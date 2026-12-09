@@ -1537,7 +1537,7 @@
           </label>
           <div class="flex items-center gap-2 shrink-0">
             <span class="text-[11px] font-extrabold px-2 py-0.5 rounded-lg bg-amber-400/20 text-amber-700 dark:text-amber-300">+${m.coins} Xu</span>
-            <button onclick="delDailyMission('${m.id}')" class="text-slate-400 hover:text-rose-500 text-xs font-bold px-1">✕</button>
+            <button onclick="delDailyMission('${m.id}')" title="Xóa nhiệm vụ (Cần PIN Phụ Huynh)" class="text-slate-400 hover:text-rose-500 text-xs font-bold px-1">✕</button>
           </div>
         </div>`).join('');
 
@@ -1570,7 +1570,13 @@
       appState.missions.push({ id: 'm_' + Date.now(), text: inp.value.trim(), xp: 25, coins: 15, done: false });
       inp.value = ''; saveState(); renderMissions(); renderDash();
     }
-    function delDailyMission(id) { appState.missions = appState.missions.filter(m => m.id !== id); saveState(); renderMissions(); renderDash(); }
+    function delDailyMission(id) {
+      requireParentPin('Xóa Nhiệm vụ Hằng Ngày', () => {
+        appState.missions = appState.missions.filter(m => m.id !== id);
+        saveState(); renderMissions(); renderDash();
+        showToast('Đã xóa nhiệm vụ hằng ngày.', '🗑️');
+      });
+    }
     function resetDailyMissions() { appState.missions.forEach(m => m.done = false); saveState(); renderMissions(); renderDash(); showToast('Đã làm mới nhiệm vụ ngày!', '🔄'); }
 
     function toggleWeeklyMission(id, evt) {
