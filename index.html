@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Học Viện Đặc Vụ Tri Thức • Full Edition</title>
+  <title>Học Viện Đặc Vụ Tri Thức • Season 2 (HK1 Boss)</title>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -158,6 +158,36 @@
   </div>
 
 
+  <!-- Eye-Care & Life-Fact Reminder Modal -->
+  <div id="eyecare-modal" class="fixed inset-0 z-[94] hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+    <div class="glass-card rounded-3xl max-w-md w-full p-6 space-y-4 border-2 border-emerald-400/70 text-center">
+      <div class="flex items-center justify-between">
+        <span id="ec-badge" class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-400/40">👁️ BẢO VỆ MẮT &amp; SỨC KHỎE</span>
+        <button onclick="closeEyeCareModal()" class="w-8 h-8 rounded-full bg-slate-200/80 dark:bg-slate-800 flex items-center justify-center text-sm font-bold">✕</button>
+      </div>
+      <div id="ec-emoji" class="text-5xl sm:text-6xl">🔋</div>
+      <h3 id="ec-title" class="text-xl font-extrabold text-slate-900 dark:text-white leading-snug">Đến giờ nghỉ mắt rồi Đặc Vụ ơi!</h3>
+      <p id="ec-sub" class="text-xs font-bold text-slate-500 dark:text-slate-400">Hôm nay con đã dùng web <span id="ec-used-mins">0</span> / <span id="ec-limit-mins">45</span> phút.</p>
+
+      <div class="p-4 rounded-2xl bg-gradient-to-br from-emerald-500/10 via-sky-500/10 to-violet-500/10 border border-emerald-400/40 text-left space-y-2">
+        <div class="text-[11px] font-extrabold uppercase text-emerald-700 dark:text-emerald-300">💡 BÍ KÍP ĐỜI SỐNG &amp; SỨC KHỎE:</div>
+        <div id="ec-fact-title" class="text-sm font-extrabold text-slate-900 dark:text-white">...</div>
+        <p id="ec-fact-vi" class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">...</p>
+        <p id="ec-fact-en" class="text-xs font-semibold text-sky-700 dark:text-sky-300 italic">...</p>
+      </div>
+
+      <div class="flex flex-col gap-2 pt-1">
+        <div class="flex gap-2">
+          <button type="button" onclick="showNextEyeCareTip()" class="btn-bounce flex-1 py-2.5 rounded-2xl bg-slate-200/80 dark:bg-slate-800 font-bold text-xs">🎲 Bí kíp khác</button>
+          <button type="button" onclick="closeEyeCareModal()" id="ec-ok-btn" class="btn-bounce flex-1 py-2.5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-extrabold text-xs shadow-md">Con đã nhớ! ✅</button>
+        </div>
+        <button id="ec-unlock-btn" type="button" onclick="dadExtendScreenTime()" class="hidden btn-bounce w-full py-2.5 rounded-2xl bg-violet-500/15 text-violet-700 dark:text-violet-300 border border-violet-400/40 font-extrabold text-xs">
+          🔐 Bố mở thêm +15 phút (Nhập PIN)
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- Parent PIN Modal (4-digit lock) -->
   <div id="pin-modal" class="fixed inset-0 z-[96] hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
     <div id="pin-modal-card" class="glass-card rounded-3xl max-w-sm w-full p-6 space-y-4 border-2 border-violet-400/50">
@@ -276,6 +306,7 @@
               <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-700 dark:text-amber-300 border border-amber-400/40">💰 <span id="hdr-coins">0</span> Xu</span>
               <span class="text-xs font-bold text-orange-600 dark:text-orange-300">🔥 <span id="hdr-streak">1</span> ngày</span>
               <span class="text-xs font-bold text-pink-600 dark:text-pink-300">🏆 <span id="hdr-trophies">0</span>/32</span>
+              <button type="button" onclick="openEyeCareModal(false)" title="Thời gian dùng web hôm nay &amp; Bí kíp Sống Khỏe" class="btn-bounce text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-400/30">👁️ <span id="hdr-screentime">0/45p</span></button>
             </div>
           </div>
         </div>
@@ -347,6 +378,22 @@
         </div>
       </div>
 
+      <!-- HK1 Boss Campaign Banner -->
+      <div class="glass-card rounded-3xl p-4 sm:p-5 border-2 border-rose-400/50 bg-gradient-to-r from-rose-500/10 via-amber-400/10 to-violet-500/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-rose-500 to-amber-500 text-white text-2xl flex items-center justify-center shadow shrink-0">⚔️</div>
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-rose-500 text-white">SEASON 2 • SỰ KIỆN ĐẶC BIỆT</span>
+              <span class="text-xs font-extrabold text-amber-700 dark:text-amber-300" id="home-hk1-progress">0/7 môn đã chốt điểm</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-extrabold mt-0.5">Chiến Dịch Boss HK1 (29/12 – 07/01): Săn Rương Bất Bại!</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-300">Mỗi điểm 10 (+150 Xu) • Điểm 9.5 (+100 Xu) • 7/7 môn ≥ 9 mở Rương Bất Bại (+300 Xu + Nâng cấp tiệc Ông Chú HQ)!</p>
+          </div>
+        </div>
+        <button onclick="goToHk1Section()" class="btn-bounce px-4 py-2.5 rounded-2xl bg-gradient-to-r from-rose-500 to-amber-500 text-white font-extrabold text-xs shadow-md shrink-0">⚔️ Xem Bảng Boss HK1 →</button>
+      </div>
+
       <!-- Quick Overview Cards -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="glass-card rounded-3xl p-4 flex flex-col justify-between gap-2">
@@ -356,7 +403,7 @@
         </div>
         <div class="glass-card rounded-3xl p-4 flex flex-col justify-between gap-2">
           <div class="flex items-center justify-between text-xs font-extrabold text-slate-500 dark:text-slate-400"><span>LUYỆN NÓI TIẾNG ANH</span><span>🎤</span></div>
-          <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-300"><span id="dash-speak-done">0</span>/12 câu</div>
+          <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-300"><span id="dash-speak-done">0</span>/15 bài</div>
           <button onclick="switchTab('language')" class="btn-bounce py-1.5 rounded-xl bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-bold text-xs">Luyện nói ngay →</button>
         </div>
         <div class="glass-card rounded-3xl p-4 flex flex-col justify-between gap-2">
@@ -375,7 +422,7 @@
       <div class="glass-card rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h3 class="text-lg font-extrabold">📚 Kho 70 Bí Mật Kỳ Thú (<span id="fact-learned-cnt">0</span>/70 đã nhớ)</h3>
+            <h3 class="text-lg font-extrabold">📚 Kho 80 Bí Mật Kỳ Thú (<span id="fact-learned-cnt">0</span>/80 đã nhớ)</h3>
             <p class="text-xs text-slate-500 dark:text-slate-400">Lọc theo chủ đề hoặc bấm thẻ bất kỳ để đọc, nghe phát âm Anh-Mỹ và tích Xu!</p>
           </div>
           <div id="fact-cat-filters" class="flex items-center gap-1.5 overflow-x-auto scroll-thin pb-1 sm:pb-0"></div>
@@ -393,9 +440,9 @@
           <div class="flex items-center justify-between flex-wrap gap-2">
             <div>
               <h2 class="text-xl font-extrabold">🎯 Nhiệm Vụ Hằng Ngày</h2>
-              <p class="text-xs text-slate-500 dark:text-slate-400">Tích hoàn thành để nhận XP + Xu Đặc Vụ &amp; pháo hoa!</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Mỗi nhiệm vụ nhận thưởng 1 lần/ngày &amp; tự làm mới sang ngày hôm sau!</p>
             </div>
-            <button onclick="resetDailyMissions()" class="btn-bounce px-3 py-1.5 rounded-xl bg-slate-200/80 dark:bg-slate-800 text-xs font-bold">🔄 Làm mới ngày mới</button>
+            <button onclick="resetDailyMissions()" class="btn-bounce px-3 py-1.5 rounded-xl bg-slate-200/80 dark:bg-slate-800 text-xs font-bold">🔒 Làm mới (PIN)</button>
           </div>
           <form onsubmit="addDailyMission(event)" class="flex gap-2">
             <input id="new-mission-input" type="text" placeholder="Thêm nhiệm vụ mới..." class="flex-1 px-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-violet-500" />
@@ -408,7 +455,7 @@
         <div class="lg:col-span-5 glass-card rounded-3xl p-5 sm:p-6 flex flex-col items-center justify-between gap-4">
           <div class="text-center">
             <h2 class="text-xl font-extrabold">⏱️ Đồng Hồ Tập Trung</h2>
-            <p class="text-xs text-slate-500 dark:text-slate-400">Xong 1 phiên học nhận <strong>+40 XP &amp; +25 Xu</strong></p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Xong 1 phiên học nhận <strong>+40 XP &amp; +25 Xu</strong> (tối đa 2 lượt Xu/ngày)</p>
           </div>
           <div class="flex items-center gap-2 flex-wrap justify-center">
             <button id="tp-15" onclick="setTimerPreset(15, false)" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-200/80 dark:bg-slate-800">15 phút</button>
@@ -450,6 +497,27 @@
         </form>
         <div id="weekly-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
       </div>
+
+      <!-- HK1 EXAM BOSS CAMPAIGN (7 SUBJECTS) -->
+      <div id="hk1-boss-section" class="glass-card rounded-3xl p-5 sm:p-6 space-y-4 border-2 border-rose-400/60 bg-gradient-to-br from-rose-500/10 via-transparent to-violet-500/10">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase bg-gradient-to-r from-rose-500 to-amber-500 text-white">⚔️ SỰ KIỆN BOSS HỌC KÌ I (2026–2027)</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-extrabold bg-slate-900/10 dark:bg-white/10 text-slate-700 dark:text-rose-200">🔒 Bố nhập điểm bằng PIN</span>
+            </div>
+            <h2 class="text-xl font-extrabold mt-1.5">🏆 Bảng Vàng 7 Môn Thi &amp; Rương Bất Bại</h2>
+            <p class="text-xs text-slate-600 dark:text-slate-300">
+              Thưởng nóng từng môn: <strong>Điểm 10 (+150 Xu, +80 XP)</strong> • <strong>Điểm 9.5 (+100 Xu, +60 XP)</strong> • <strong>Điểm 9 (+50 Xu, +40 XP)</strong>.
+              Chặng 1 xong xả hơi <strong>Xem phim hành động</strong> • Chặng 2 xong mở tiệc <strong>Ông Chú Hàn Quốc</strong>!
+            </p>
+          </div>
+          <div id="hk1-chest-badge" class="px-3.5 py-2 rounded-2xl bg-amber-400/20 border border-amber-400/50 text-xs font-extrabold text-amber-800 dark:text-amber-200 shrink-0 text-center">
+            🎁 Rương Bất Bại: 0/7 môn ≥ 9
+          </div>
+        </div>
+        <div id="hk1-subjects-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+      </div>
     </section>
 
     <!-- ===================================================================== -->
@@ -464,14 +532,14 @@
         <div class="inline-flex p-1 rounded-2xl bg-slate-200/80 dark:bg-slate-900/80 overflow-x-auto max-w-full">
           <button id="lang-btn-speak" onclick="switchLangSub('speak')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold whitespace-nowrap bg-gradient-to-r from-sky-500 to-violet-500 text-white shadow">🎤 Luyện Nói Anh</button>
           <button id="lang-btn-viet" onclick="switchLangSub('viet')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold whitespace-nowrap text-slate-600 dark:text-slate-300">✍️ Rèn Văn Việt</button>
-          <button id="lang-btn-flash" onclick="switchLangSub('flash')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold whitespace-nowrap text-slate-600 dark:text-slate-300">🃏 Flashcards 24</button>
+          <button id="lang-btn-flash" onclick="switchLangSub('flash')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold whitespace-nowrap text-slate-600 dark:text-slate-300">🃏 Flashcards 32</button>
         </div>
       </div>
 
       <!-- SUB-TAB 3A: SPEAKING -->
       <div id="lang-sub-speak" class="grid grid-cols-1 lg:grid-cols-12 gap-5">
         <div class="lg:col-span-4 glass-card rounded-3xl p-4 space-y-2.5 max-h-[540px] overflow-y-auto scroll-thin">
-          <div class="text-xs font-extrabold uppercase text-slate-500 dark:text-slate-400 px-1">Chọn câu nói ngắn vui (12 chủ đề dễ)</div>
+          <div class="text-xs font-extrabold uppercase text-slate-500 dark:text-slate-400 px-1">Chọn bài nói (15 chủ đề Edupia 4 & Giao tiếp vui)</div>
           <div id="speak-topic-list" class="space-y-2"></div>
         </div>
         <div class="lg:col-span-8 glass-card rounded-3xl p-5 sm:p-6 space-y-4">
@@ -548,7 +616,7 @@
             </div>
             <textarea id="essay-textarea" rows="4" placeholder="Con hãy viết 3–5 câu thật sinh động có dùng ít nhất 2 từ đắt giá ở trên nhé..." class="w-full p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-pink-500"></textarea>
             <div class="flex items-center justify-between gap-2">
-              <span class="text-xs text-slate-500 dark:text-slate-400">Lưu bài nhận ngay <strong>+30 XP &amp; +20 Xu</strong></span>
+              <span class="text-xs text-slate-500 dark:text-slate-400">Lưu bài nhận <strong>+30 XP &amp; +20 Xu</strong> (tối đa 1 lần thưởng/ngày)</span>
               <button onclick="saveEssay(event)" class="btn-bounce px-5 py-2.5 rounded-2xl bg-gradient-to-r from-pink-500 to-violet-500 text-white font-bold text-xs sm:text-sm shadow">💾 Lưu vào Sổ Tay</button>
             </div>
             <div class="pt-2 border-t border-slate-200 dark:border-slate-800 space-y-2">
@@ -563,7 +631,7 @@
       <div id="lang-sub-flash" class="hidden glass-card rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h3 class="text-lg font-extrabold">🃏 24 Thẻ Từ Vựng Vui Nhộn (Dễ Nhớ)</h3>
+            <h3 class="text-lg font-extrabold">🃏 32 Thẻ Từ Vựng Edupia Lớp 4 & Đời Sống</h3>
             <p class="text-xs text-slate-500 dark:text-slate-400">Bấm vào thẻ để lật xem nghĩa tiếng Việt &amp; câu ví dụ, bấm loa để nghe phát âm chuẩn!</p>
           </div>
           <div id="flash-cat-filters" class="flex items-center gap-1.5 overflow-x-auto scroll-thin pb-1"></div>
@@ -587,7 +655,7 @@
             <div class="text-2xl">🌟</div><div class="font-extrabold text-sm">Tổng Hợp Đặc Vụ</div><div class="text-[11px] text-slate-500 dark:text-slate-400">10 câu ngẫu nhiên</div>
           </button>
           <button onclick="startGame('english')" class="btn-bounce p-4 rounded-2xl bg-sky-500/10 border border-sky-400/30 hover:border-sky-500 text-left space-y-1">
-            <div class="text-2xl">🇬🇧</div><div class="font-extrabold text-sm">Tiếng Anh Vui Nhộn</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Từ vựng &amp; câu ngắn dễ</div>
+            <div class="text-2xl">🇬🇧</div><div class="font-extrabold text-sm">Tiếng Anh Edupia 4</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Edupia, Global Success &amp; vui</div>
           </button>
           <button onclick="startGame('viet')" class="btn-bounce p-4 rounded-2xl bg-rose-500/10 border border-rose-400/30 hover:border-rose-500 text-left space-y-1">
             <div class="text-2xl">📖</div><div class="font-extrabold text-sm">Tiếng Việt Tinh Hoa</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Chính tả, thành ngữ, tu từ</div>
@@ -599,7 +667,7 @@
             <div class="text-2xl">🔬</div><div class="font-extrabold text-sm">Bí Mật Kỳ Thú (25 câu)</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Động vật, Anime, Vũ trụ &amp; AI</div>
           </button>
         </div>
-        <div class="text-xs font-bold text-slate-500 dark:text-slate-400">🏆 Kỷ lục: <span id="menu-highscore" class="text-pink-600 dark:text-pink-300 text-sm">0</span> điểm • Đã đấu <span id="menu-games-played">0</span> trận • Kho 70 câu đố vui</div>
+        <div class="text-xs font-bold text-slate-500 dark:text-slate-400">🏆 Kỷ lục: <span id="menu-highscore" class="text-pink-600 dark:text-pink-300 text-sm">0</span> điểm • Đã đấu <span id="menu-games-played">0</span> trận • Kho 84 câu đố (có Edupia 4) • <span id="menu-game-cap" class="text-amber-600 dark:text-amber-300">Lượt nhận Xu hôm nay: 3/3</span></div>
       </div>
 
       <div id="game-arena" class="hidden rounded-3xl p-5 sm:p-6 bg-slate-900 text-white border-2 border-sky-400/40 shadow-2xl space-y-5 arena-crosshair">
@@ -769,6 +837,12 @@
             <input id="dv-req" type="number" min="0" value="0" placeholder="YC Tuần" title="Số nhiệm vụ tuần yêu cầu" class="sm:col-span-2 px-3 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold" />
             <button type="submit" class="sm:col-span-2 btn-bounce py-2 rounded-xl bg-emerald-500 text-white text-xs font-extrabold">+ Lưu Quà</button>
           </form>
+          <form onsubmit="dadAdjustCoins(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-center pt-2 border-t border-slate-300/70 dark:border-slate-700">
+            <div class="sm:col-span-4 text-xs font-extrabold text-slate-600 dark:text-slate-300">💰 Điều chỉnh Xu thủ công (Thưởng/Trừ):</div>
+            <input id="dad-coin-delta" type="number" required placeholder="VD: 150 hoặc -100" class="sm:col-span-3 px-3 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold" />
+            <input id="dad-coin-note" type="text" placeholder="Lý do (VD: Thưởng điểm 10 Toán)" class="sm:col-span-3 px-3 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold" />
+            <button type="submit" class="sm:col-span-2 btn-bounce py-2 rounded-xl bg-amber-500 text-white text-xs font-extrabold">Cập nhật Xu</button>
+          </form>
         </div>
 
         <div id="voucher-shop-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
@@ -910,6 +984,18 @@
       { id: 'f68', cat: 'Công nghệ & AI', emoji: '🎮', title: 'Trò chơi điện tử đầu tiên được tạo ra trên máy hiện sóng', en: 'One of the earliest video games was a simple tennis game in 1958!', vi: 'Một trong những trò chơi điện tử đầu tiên năm 1958 chỉ có một chấm sáng nảy qua lại như đánh bóng bàn trên màn hình tròn nhỏ!', vocab: ['game: trò chơi', 'tennis: quần vợt'] },
       { id: 'f69', cat: 'Công nghệ & AI', emoji: '📷', title: 'Chiếc máy ảnh kỹ thuật số đầu tiên nặng gần 4 kg!', en: 'The first digital camera in 1975 was as heavy as a bowling ball!', vi: 'Chiếc máy ảnh kỹ thuật số đầu tiên năm 1975 nặng gần 4 kg và mất tới 23 giây chỉ để lưu một tấm ảnh đen trắng!', vocab: ['camera: máy ảnh', 'heavy: nặng'] },
       { id: 'f70', cat: 'Công nghệ & AI', emoji: '🖱️', title: 'Con chuột máy tính đầu tiên làm bằng... gỗ!', en: 'The very first computer mouse was a small wooden box with two wheels!', vi: 'Con chuột máy tính đầu tiên năm 1964 được làm từ một hộp gỗ nhỏ có dây nối phía sau trông giống đuôi chuột nên có tên là Mouse!', vocab: ['mouse: con chuột', 'wooden: bằng gỗ'] },
+
+      // 10 NEW LIFE SAFETY & HEALTH FACTS (f71 - f80)
+      { id: 'f71', cat: 'Sức khỏe & Đời sống', emoji: '🔌', title: 'Tuyệt đối không vừa dùng điện thoại vừa sạc pin!', en: 'Never use a phone while charging! It gets hot and can be dangerous!', vi: 'Vừa dùng điện thoại vừa sạc làm pin nóng lên rất nhanh, dễ chai pin và có nguy cơ rò điện hoặc cháy nổ. Hãy đợi sạc xong rồi dùng nhé!', vocab: ['charge: sạc pin', 'dangerous: nguy hiểm'] },
+      { id: 'f72', cat: 'Sức khỏe & Đời sống', emoji: '⚡', title: 'Tắt aptomat và thiết bị điện khi không sử dụng', en: 'Turn off switches and electrical devices when not in use to stay safe!', vi: 'Tắt quạt, đèn, TV và aptomat (khi cần) lúc không dùng vừa giúp gia đình tiết kiệm điện, vừa phòng tránh chập cháy an toàn tuyệt đối!', vocab: ['turn off: tắt đi', 'save energy: tiết kiệm điện'] },
+      { id: 'f73', cat: 'Sức khỏe & Đời sống', emoji: '🌙', title: 'Thức khuya làm hại quá trình phát triển chiều cao!', en: 'Going to bed late stops your body from growing tall! Sleep before 10 PM!', vi: 'Hormone tăng trưởng chiều cao tiết ra mạnh nhất từ 22h đến 2h sáng khi con ngủ thật sâu. Thức khuya sẽ làm lỡ "khung giờ vàng" để cao lớn!', vocab: ['grow tall: cao lớn', 'sleep early: ngủ sớm'] },
+      { id: 'f74', cat: 'Sức khỏe & Đời sống', emoji: '🥛', title: 'Uống sữa giúp cao lớn và phát triển trí tuệ!', en: 'Milk is rich in calcium and protein for tall bones and a sharp brain!', vi: 'Sữa chứa nhiều Canxi, Vitamin D và đạm giúp xương chắc khỏe, phát triển chiều cao vượt trội và tiếp năng lượng cho trí não thông minh!', vocab: ['calcium: canxi', 'sharp brain: trí não nhạy bén'] },
+      { id: 'f75', cat: 'Sức khỏe & Đời sống', emoji: '🐟', title: 'Ăn cá cực kỳ tốt cho trí não và đôi mắt!', en: 'Eating fish gives your brain Omega-3 to remember lessons faster!', vi: 'Cá (như cá hồi, cá thu, cá đồng) giàu chất béo tốt Omega-3 và DHA—được ví như "siêu nhiên liệu" giúp não nhớ bài nhanh và mắt sáng tinh anh!', vocab: ['fish: con cá', 'remember: ghi nhớ'] },
+      { id: 'f76', cat: 'Sức khỏe & Đời sống', emoji: '👁️', title: 'Quy tắc 20-20-20 bảo vệ mắt khi dùng máy tính', en: 'Every 20 minutes, look at something 20 feet away for 20 seconds!', vi: 'Cứ học hoặc chơi trên laptop 20 phút, con hãy nhìn ra xa khoảng 6 mét trong 20 giây để mắt được thư giãn, không bị mỏi hay cận thị!', vocab: ['relax: thư giãn', 'seconds: giây'] },
+      { id: 'f77', cat: 'Sức khỏe & Đời sống', emoji: '🪑', title: 'Ngồi học thẳng lưng, đủ ánh sáng tránh cận thị', en: 'Sit up straight in a bright room to protect your eyes and back!', vi: 'Giữ lưng thẳng, mắt cách vở hoặc màn hình khoảng 30–50 cm và bật đủ đèn học giúp con có dáng đẹp và đôi mắt sáng khỏe lâu dài!', vocab: ['straight: thẳng', 'bright: sáng sủa'] },
+      { id: 'f78', cat: 'Sức khỏe & Đời sống', emoji: '💧', title: 'Uống đủ nước lọc giúp não tỉnh táo và tập trung', en: 'Your brain is mostly water! Drinking water helps you focus better!', vi: 'Hơn 70% bộ não là nước! Uống từng ngụm nước lọc đều đặn mỗi ngày giúp đầu óc hết mệt mỏi, tính toán nhanh hơn và da dẻ khỏe khoắn!', vocab: ['water: nước lọc', 'focus: tập trung'] },
+      { id: 'f79', cat: 'Sức khỏe & Đời sống', emoji: '🧼', title: 'Rửa tay bằng xà phòng 20 giây đánh bay vi khuẩn', en: 'Washing hands with soap for 20 seconds keeps germs far away!', vi: 'Rửa tay kỹ với xà phòng trước khi ăn và sau khi đi ngoài về (lâu bằng hát 2 lần bài Happy Birthday) giúp loại bỏ hầu hết vi khuẩn gây bệnh!', vocab: ['soap: xà phòng', 'germs: vi khuẩn'] },
+      { id: 'f80', cat: 'Sức khỏe & Đời sống', emoji: '🥦', title: 'Ăn rau xanh và trái cây tạo "áo giáp" miễn dịch', en: 'Colorful veggies and fruits give you vitamins to stay strong!', vi: 'Rau xanh và trái cây tươi chứa hàng loạt Vitamin tự nhiên giúp cơ thể tạo lớp khiên khỏe mạnh, ít bị ốm vặt mùa thi!', vocab: ['fruit: trái cây', 'strong: khỏe mạnh'] },
     ];
 
     const SPEAKING_PROMPTS = [
@@ -925,6 +1011,9 @@
       { id: 'sp10', title: '10. Stay Safe Online (An toàn mạng)', en: 'I never tell strangers my password or home address!', vi: 'Mình không bao giờ nói mật khẩu hay địa chỉ nhà cho người lạ!' },
       { id: 'sp11', title: '11. Four Seasons (Bốn mùa)', en: 'I love autumn because the wind is cool and gentle!', vi: 'Mình thích mùa thu vì làn gió thật mát mẻ và dịu dàng!' },
       { id: 'sp12', title: '12. Super Hero (Siêu anh hùng)', en: 'A good hero is brave, kind, and always helps friends!', vi: 'Một người hùng tốt bụng thì dũng cảm, nhân hậu và luôn giúp đỡ bạn bè!' },
+      { id: 'sp13', title: '13. Edupia: My School Day (Ngày đi học)', en: 'Every morning, I go to school early. My favorite subjects are English, Math, and Science!', vi: 'Mỗi sáng mình đi học sớm. Môn học yêu thích của mình là Tiếng Anh, Toán và Khoa học!' },
+      { id: 'sp14', title: '14. Edupia: Weekend Family (Cuối tuần)', en: 'On weekends, I love going out to eat delicious food with my family!', vi: 'Cuối tuần mình rất thích đi ăn món ngon cùng gia đình!' },
+      { id: 'sp15', title: '15. Edupia: Never Give Up (Không bỏ cuộc)', en: 'When a puzzle is hard, I take a deep breath and try again. Practice makes progress!', vi: 'Khi gặp câu đố khó, mình hít thở sâu và thử lại. Luyện tập giúp mình tiến bộ!' },
     ];
 
     const VIET_UPGRADES = [
@@ -958,6 +1047,14 @@
     const VOCAB_CHIPS = ['lấp lánh', 'rì rào', 'dịu dàng', 'thoang thoảng', 'uy nghi', 'tinh nghịch', 'óng ả', 'trong trẻo', 'rộn ràng', 'mềm mại', 'lung linh', 'ấm áp'];
 
     const FLASHCARDS = [
+      { cat: 'Edupia Lớp 4', en: 'Curiosity', ipa: '/ˌkjʊə.riˈɒs.ə.ti/', vi: 'Sự tò mò, ham học hỏi', ex: 'Curiosity helps scientists discover amazing things.' },
+      { cat: 'Edupia Lớp 4', en: 'Brilliant', ipa: '/ˈbrɪl.jənt/', vi: 'Thông minh xuất sắc', ex: 'That is a brilliant answer!' },
+      { cat: 'Edupia Lớp 4', en: 'Concentrate', ipa: '/ˈkɒn.sən.treɪt/', vi: 'Tập trung cao độ', ex: 'I concentrate on my homework for 25 minutes.' },
+      { cat: 'Edupia Lớp 4', en: 'Achievement', ipa: '/əˈtʃiːv.mənt/', vi: 'Thành tích, thành tựu', ex: 'Winning this gold trophy is a great achievement.' },
+      { cat: 'Edupia Lớp 4', en: 'Confident', ipa: '/ˈkɒn.fɪ.dənt/', vi: 'Tự tin', ex: 'She feels confident when speaking English.' },
+      { cat: 'Edupia Lớp 4', en: 'Experiment', ipa: '/ɪkˈsper.ɪ.mənt/', vi: 'Thí nghiệm khoa học', ex: 'We did a fun science experiment in class.' },
+      { cat: 'Edupia Lớp 4', en: 'Forecast', ipa: '/ˈfɔː.kɑːst/', vi: 'Dự báo thời tiết', ex: 'Dad checks the weather forecast every morning.' },
+      { cat: 'Edupia Lớp 4', en: 'Adventure', ipa: '/ədˈven.tʃər/', vi: 'Cuộc phiêu lưu', ex: 'This action movie is full of exciting adventure.' },
       { cat: 'Đời sống & Vui chơi', en: 'Hero', ipa: '/ˈhɪə.rəʊ/', vi: 'Anh hùng', ex: 'The brave hero saved the cat.' },
       { cat: 'Đời sống & Vui chơi', en: 'Rainbow', ipa: '/ˈreɪn.bəʊ/', vi: 'Cầu vồng', ex: 'Look at the colorful rainbow!' },
       { cat: 'Đời sống & Vui chơi', en: 'Delicious', ipa: '/dɪˈlɪʃ.əs/', vi: 'Ngon tuyệt', ex: 'This fried chicken is delicious.' },
@@ -1002,6 +1099,21 @@
       { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Màu "Purple" là màu gì?', opts: ['Màu hồng', 'Màu tím', 'Màu cam', 'Màu vàng'], ans: 1, exp: 'Purple = Màu tím (màu lưỡi hươu cao cổ!).' },
       { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: '"My dad is ___ than me."', opts: ['tall', 'taller', 'tallest', 'short'], ans: 1, exp: 'So sánh hơn: taller (cao hơn).' },
       { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Từ "Astronaut" có nghĩa là gì?', opts: ['Phi hành gia', 'Họa sĩ', 'Bác sĩ', 'Đầu bếp'], ans: 0, exp: 'Astronaut = Phi hành gia bay vào vũ trụ.' },
+      // Tiếng Anh Edupia 4 (Global Success & Movers - 14 câu chuẩn)
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"She ___ to school by bike every morning."', opts: ['go', 'goes', 'going', 'went'], ans: 1, exp: 'Chủ ngữ "She" ở thì hiện tại đơn dùng "goes".' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Look! The birds ___ in the sky."', opts: ['fly', 'flew', 'are flying', 'is flying'], ans: 2, exp: '"Look!" + chủ ngữ số nhiều "birds" -> "are flying".' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: 'What is the opposite of "ancient"?', opts: ['old', 'modern', 'heavy', 'quiet'], ans: 1, exp: 'Ancient (cổ xưa) >< Modern (hiện đại).' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"I am very interested ___ drawing anime."', opts: ['on', 'at', 'in', 'with'], ans: 2, exp: 'Cấu trúc: be interested in + V-ing/Noun.' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Yesterday, we ___ a great action movie."', opts: ['watch', 'watched', 'watching', 'watches'], ans: 1, exp: 'Yesterday -> thì quá khứ đơn: "watched".' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"This math puzzle is ___ than the last one."', opts: ['easy', 'easier', 'easiest', 'more easy'], ans: 1, exp: 'So sánh hơn: easy -> easier.' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: 'Choose the odd one out (khác loại):', opts: ['Astronaut', 'Scientist', 'Detective', 'Telescope'], ans: 3, exp: 'Telescope là đồ vật (kính thiên văn), 3 từ kia là nghề nghiệp.' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Would you like ___ orange juice?"', opts: ['a', 'an', 'some', 'many'], ans: 2, exp: 'Lời mời lịch sự dùng "some" với danh từ không đếm được.' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: 'What does "curious" mean?', opts: ['Ham học hỏi, tò mò', 'Buồn ngủ', 'Nhút nhát', 'Mệt mỏi'], ans: 0, exp: '"Curious" nghĩa là tò mò, thích khám phá.' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"How ___ books do you have?"', opts: ['much', 'many', 'old', 'often'], ans: 1, exp: 'Books đếm được số nhiều -> "How many".' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"We ___ go to school on Sundays."', opts: ['doesn’t', 'don’t', 'aren’t', 'isn’t'], ans: 1, exp: 'Chủ ngữ "We" phủ định động từ thường dùng "don’t".' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: 'Synonym (đồng nghĩa) of "clever" is:', opts: ['smart', 'lazy', 'slow', 'sad'], ans: 0, exp: 'Clever = Smart (thông minh).' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Where ___ you born?"', opts: ['was', 'were', 'are', 'did'], ans: 1, exp: 'Chủ ngữ "you" ở quá khứ dùng "were".' },
+      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Can you play the piano?" — "Yes, ___."', opts: ['I do', 'I am', 'I can', 'I have'], ans: 2, exp: 'Câu hỏi với "Can" trả lời là "Yes, I can."' },
 
       // Tiếng Việt Tinh Hoa (15)
       { cat: 'viet', catName: 'Tiếng Việt Tinh Hoa', q: 'Từ nào sau đây là từ láy toàn bộ?', opts: ['Xanh xanh', 'Xanh ngắt', 'Xanh tươi', 'Xanh lam'], ans: 0, exp: '"Xanh xanh" lặp lại hoàn toàn tiếng gốc.' },
@@ -1131,19 +1243,20 @@
     ];
 
     const DEFAULT_VOUCHERS = [
-      { id: 'v_jollibee', icon: '🍗', title: 'Đi ăn Jollibee cùng bố', coins: 600, reqWeekly: 0, desc: 'Gà rán giòn tan & mì Ý siêu ngon!' },
-      { id: 'v_korean',   icon: '🍲', title: 'Đi ăn "Ông Chú Hàn Quốc"', coins: 800, reqWeekly: 0, desc: 'Thưởng thức món Hàn siêu mê cùng bố!' },
-      { id: 'v_movie',    icon: '🎬', title: 'Xem phim hành động cùng bố', coins: 400, reqWeekly: 0, desc: 'Chọn phim hành động siêu hay + bỏng ngô!' },
-      { id: 'v_cash10',   icon: '💵', title: 'Thưởng tiền mặt 10.000đ', coins: 300, reqWeekly: 1, desc: 'Yêu cầu hoàn thành ít nhất 1 Nhiệm vụ Tuần.' },
-      { id: 'v_cash20',   icon: '💵', title: 'Thưởng tiền mặt 20.000đ', coins: 550, reqWeekly: 2, desc: 'Yêu cầu hoàn thành ít nhất 2 Nhiệm vụ Tuần.' },
-      { id: 'v_cash50',   icon: '💰', title: 'Thưởng tiền mặt 50.000đ (Boss)', coins: 1200, reqWeekly: 3, desc: 'Yêu cầu hoàn thành 3 Nhiệm vụ Tuần Khó (Boss)!' },
+      { id: 'v_jollibee', icon: '🍗', title: 'Đi ăn Jollibee cùng bố', coins: 1800, reqWeekly: 0, desc: 'Mục tiêu ~7 ngày chăm chỉ! Gà rán giòn tan & mì Ý siêu ngon!' },
+      { id: 'v_korean',   icon: '🍲', title: 'Đi ăn "Ông Chú Hàn Quốc"', coins: 2200, reqWeekly: 0, desc: 'Mục tiêu ~7–8 ngày chăm chỉ! Thưởng thức món Hàn siêu mê cùng bố!' },
+      { id: 'v_movie',    icon: '🎬', title: 'Xem phim hành động cùng bố', coins: 1000, reqWeekly: 0, desc: 'Mục tiêu ~3–4 ngày chăm chỉ! Chọn phim siêu hay + bỏng ngô!' },
+      { id: 'v_cash10',   icon: '💵', title: 'Thưởng tiền mặt 10.000đ', coins: 500, reqWeekly: 1, desc: 'Yêu cầu hoàn thành ít nhất 1 Nhiệm vụ Tuần.' },
+      { id: 'v_cash20',   icon: '💵', title: 'Thưởng tiền mặt 20.000đ', coins: 1000, reqWeekly: 2, desc: 'Yêu cầu hoàn thành ít nhất 2 Nhiệm vụ Tuần.' },
+      { id: 'v_cash50',   icon: '💰', title: 'Thưởng tiền mặt 50.000đ (Boss)', coins: 2000, reqWeekly: 3, desc: 'Yêu cầu hoàn thành 3 Nhiệm vụ Tuần Khó (Boss)!' },
     ];
 
     const DEFAULT_DAILY_MISSIONS = [
       { id: 'm1', text: 'Hoàn thành bài trên Uniclass', xp: 30, coins: 20, done: false },
+      { id: 'm_edupia', text: 'Luyện Tiếng Anh Edupia', xp: 25, coins: 15, done: false },
       { id: 'm2', text: 'Khám phá Bình dân học vụ số AI', xp: 30, coins: 20, done: false },
       { id: 'm3', text: 'Đọc & ghi nhớ 3 Bí mật kỳ thú mới', xp: 25, coins: 20, done: false },
-      { id: 'm4', text: 'Đọc 1 câu Tiếng Anh ngắn hoặc vẽ 1 hình vui', xp: 25, coins: 15, done: false },
+      { id: 'm4', text: 'Đọc 1 câu Tiếng Anh hoặc vẽ 1 hình vui', xp: 25, coins: 15, done: false },
     ];
 
     const DEFAULT_WEEKLY_MISSIONS = [
@@ -1151,6 +1264,16 @@
       { id: 'w2', text: 'Thuộc 20 Bí mật kỳ thú trong Kho Tri Thức', done: false },
       { id: 'w3', text: 'Đạt hạng S trong Đấu Trường Đố Vui', done: false },
       { id: 'w4', text: 'Vẽ xong 2 tranh Anime hoặc làm 1 món Handmade', done: false },
+    ];
+
+    const HK1_SUBJECTS = [
+      { id: 'eng',  stage: 1, date: 'Thứ 3 (29/12)', icon: '🇬🇧', name: 'Tiếng Anh' },
+      { id: 'it',   stage: 1, date: 'Thứ 4 (30/12)', icon: '💻', name: 'Tin học' },
+      { id: 'his',  stage: 1, date: 'Thứ 5 (31/12)', icon: '🗺️', name: 'Lịch sử - Địa lí' },
+      { id: 'viet', stage: 2, date: 'Thứ 3 (05/01)', icon: '📖', name: 'Tiếng Việt' },
+      { id: 'math', stage: 2, date: 'Thứ 3 (05/01)', icon: '🧮', name: 'Toán' },
+      { id: 'sci',  stage: 2, date: 'Thứ 4 (06/01)', icon: '🔬', name: 'Khoa học' },
+      { id: 'tech', stage: 2, date: 'Thứ 5 (07/01)', icon: '🛠️', name: 'Công nghệ' },
     ];
 
     const TROPHIES = [
@@ -1262,10 +1385,40 @@
         unlockedStickers: ['s1'],
         pinnedStickers: ['s1'],
         parentPin: null,
+        dailyStats: { date: getTodayStr(), gamesRewarded: 0, factsRewarded: 0, essaysRewarded: 0, focusRewarded: 0, activeSeconds: 0, timeLimitMins: 45, lastBreakMin: 0 },
+        _restoredEdupiaMission: false,
+        _v7PriceRebalance: false,
+        hk1Scores: {},
+        hk1Rewarded: {},
+        hk1ChestClaimed: false,
       };
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        return raw ? { ...def, ...JSON.parse(raw) } : def;
+        const st = raw ? { ...def, ...JSON.parse(raw) } : def;
+        if (!st.dailyStats || st.dailyStats.date !== getTodayStr()) {
+          st.dailyStats = { date: getTodayStr(), gamesRewarded: 0, factsRewarded: 0, essaysRewarded: 0, focusRewarded: 0, activeSeconds: 0, timeLimitMins: 45, lastBreakMin: 0 };
+        }
+        if (typeof st.dailyStats.focusRewarded !== 'number') st.dailyStats.focusRewarded = 0;
+        if (typeof st.dailyStats.activeSeconds !== 'number') st.dailyStats.activeSeconds = 0;
+        if (typeof st.dailyStats.timeLimitMins !== 'number') st.dailyStats.timeLimitMins = 45;
+        if (typeof st.dailyStats.lastBreakMin !== 'number') st.dailyStats.lastBreakMin = 0;
+        if (!st._restoredEdupiaMission) {
+          const hasEdupia = (st.missions || []).some(m => /edupia/i.test(m.text));
+          if (!hasEdupia) {
+            st.missions.splice(1, 0, { id: 'm_edupia', text: 'Luyện Tiếng Anh Edupia', xp: 25, coins: 15, done: false });
+          }
+          st._restoredEdupiaMission = true;
+        }
+        if (!st._v7PriceRebalance && Array.isArray(st.vouchers)) {
+          const newPrices = { v_jollibee: 1800, v_korean: 2200, v_movie: 1000, v_cash10: 500, v_cash20: 1000, v_cash50: 2000 };
+          st.vouchers.forEach(v => {
+            if (newPrices[v.id]) v.coins = newPrices[v.id];
+          });
+          st._v7PriceRebalance = true;
+        }
+        if (!st.hk1Scores) st.hk1Scores = {};
+        if (!st.hk1Rewarded) st.hk1Rewarded = {};
+        return st;
       } catch { return def; }
     }
 
@@ -1284,12 +1437,23 @@
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch {}
     }
 
+    function ensureDailyStats() {
+      const today = getTodayStr();
+      if (!appState.dailyStats || appState.dailyStats.date !== today) {
+        appState.dailyStats = { date: today, gamesRewarded: 0, factsRewarded: 0, essaysRewarded: 0, focusRewarded: 0, activeSeconds: 0, timeLimitMins: 45, lastBreakMin: 0 };
+      }
+      return appState.dailyStats;
+    }
+
     function updateStreak() {
       const today = getTodayStr();
       if (appState.lastActiveDate !== today) {
         const diff = Math.round((new Date(today + 'T00:00:00') - new Date(appState.lastActiveDate + 'T00:00:00')) / 86400000);
         appState.streak = diff === 1 ? appState.streak + 1 : 1;
         appState.lastActiveDate = today;
+        // Auto-reset daily missions on a new day
+        appState.missions.forEach(m => { m.done = false; });
+        ensureDailyStats();
         saveState();
       }
     }
@@ -1502,9 +1666,39 @@
     // =========================================================================
     // 6. TAB 1: BILINGUAL FACTS
     // =========================================================================
-    function renderCurrentFact() {
+    let factReadTimer = null;
+    let factReadLeft = 0;
+    function startFactReadCooldown() {
+      clearInterval(factReadTimer);
       const f = FACTS[currentFactIdx];
       const mem = appState.memorizedFacts.includes(f.id);
+      const btn = document.getElementById('btn-memorize-fact');
+      if (mem) {
+        factReadLeft = 0;
+        btn.textContent = '✅ Đã lưu vào trí nhớ!';
+        btn.className = 'btn-bounce px-4 py-2.5 rounded-2xl bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-400/40 font-bold text-xs sm:text-sm';
+        return;
+      }
+      factReadLeft = 5;
+      const updateBtn = () => {
+        if (factReadLeft > 0) {
+          btn.textContent = `⏳ Đọc kỹ Fact nhé... (${factReadLeft}s)`;
+          btn.className = 'px-4 py-2.5 rounded-2xl bg-slate-200/80 dark:bg-slate-800 text-slate-500 dark:text-slate-400 font-bold text-xs sm:text-sm cursor-not-allowed';
+        } else {
+          btn.textContent = '✅ Đã ghi nhớ (+25 XP, +10 Xu)';
+          btn.className = 'btn-bounce px-4 py-2.5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-xs sm:text-sm shadow-md';
+        }
+      };
+      updateBtn();
+      factReadTimer = setInterval(() => {
+        factReadLeft--;
+        updateBtn();
+        if (factReadLeft <= 0) clearInterval(factReadTimer);
+      }, 1000);
+    }
+
+    function renderCurrentFact() {
+      const f = FACTS[currentFactIdx];
       document.getElementById('fact-cat-badge').textContent = f.cat;
       document.getElementById('fact-emoji').textContent = f.emoji;
       document.getElementById('fact-title').textContent = f.title;
@@ -1514,19 +1708,24 @@
       viEl.classList.toggle('hidden', !showFactVi);
       document.getElementById('btn-toggle-vi').textContent = showFactVi ? '👁️ Ẩn dịch Việt' : '👁️ Hiện dịch Việt';
       document.getElementById('fact-vocab').innerHTML = f.vocab.map(v => `<span class="px-2.5 py-1 rounded-xl text-xs font-bold bg-amber-400/15 text-amber-800 dark:text-amber-200 border border-amber-400/30">🔑 ${v}</span>`).join('');
-      const btn = document.getElementById('btn-memorize-fact');
-      btn.textContent = mem ? '✅ Đã lưu vào trí nhớ!' : '✅ Đã ghi nhớ (+25 XP, +10 Xu)';
-      btn.className = mem
-        ? 'btn-bounce px-4 py-2.5 rounded-2xl bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-400/40 font-bold text-xs sm:text-sm'
-        : 'btn-bounce px-4 py-2.5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-xs sm:text-sm shadow-md';
+      startFactReadCooldown();
     }
-    function toggleFactVi() { showFactVi = !showFactVi; renderCurrentFact(); }
+    function toggleFactVi() {
+      showFactVi = !showFactVi;
+      document.getElementById('fact-vi').classList.toggle('hidden', !showFactVi);
+      document.getElementById('btn-toggle-vi').textContent = showFactVi ? '👁️ Ẩn dịch Việt' : '👁️ Hiện dịch Việt';
+    }
     function memorizeCurrentFact(evt) {
       const f = FACTS[currentFactIdx];
       if (appState.memorizedFacts.includes(f.id)) return showToast('Con đã ghi nhớ Fact này rồi! Thử Fact khác nhé.', '💡');
+      if (factReadLeft > 0) return showToast(`Con đọc kỹ cả tiếng Anh & tiếng Việt thêm ${factReadLeft} giây nhé!`, '⏳');
       appState.memorizedFacts.push(f.id);
+      const ds = ensureDailyStats();
+      const canEarnCoin = ds.factsRewarded < 5;
+      if (canEarnCoin) ds.factsRewarded++;
       playSound('coin'); fireConfetti();
-      grantRewards({ xp: 25, coins: 10 }, evt);
+      grantRewards({ xp: 25, coins: canEarnCoin ? 10 : 0 }, evt);
+      if (!canEarnCoin) showToast('Đã nhận đủ 5 lần Xu từ Fact hôm nay! Con vẫn được cộng +25 XP và tính Cúp nhé!', '💡');
       renderCurrentFact(); renderFactVault();
     }
     function showRandomFact() {
@@ -1593,20 +1792,32 @@
     }
     function toggleDailyMission(id, evt) {
       const m = appState.missions.find(x => x.id === id); if (!m) return;
+      const today = getTodayStr();
       m.done = !m.done;
       if (m.done) {
-        appState.totalMissionsDone++;
-        playSound('coin'); fireConfetti();
-        grantRewards({ xp: m.xp, coins: m.coins }, evt);
+        if (m.rewardedDate !== today) {
+          m.rewardedDate = today;
+          appState.totalMissionsDone++;
+          playSound('coin'); fireConfetti();
+          grantRewards({ xp: m.xp, coins: m.coins }, evt);
+        } else {
+          saveState(); renderDash();
+          showToast('Nhiệm vụ này con đã nhận thưởng hôm nay rồi nhé!', '✅');
+        }
       } else { saveState(); renderDash(); }
       renderMissions();
+      renderHk1Boss();
     }
     function addDailyMission(e) {
       e.preventDefault();
       const inp = document.getElementById('new-mission-input');
-      if (!inp.value.trim()) return;
-      appState.missions.push({ id: 'm_' + Date.now(), text: inp.value.trim(), xp: 25, coins: 15, done: false });
-      inp.value = ''; saveState(); renderMissions(); renderDash();
+      const val = inp.value.trim();
+      if (!val) return;
+      requireParentPin('Thêm Nhiệm vụ Hằng Ngày mới', () => {
+        appState.missions.push({ id: 'm_' + Date.now(), text: val, xp: 25, coins: 15, done: false });
+        inp.value = ''; saveState(); renderMissions(); renderDash();
+        showToast('Đã thêm nhiệm vụ hằng ngày mới!', '🎯');
+      });
     }
     function delDailyMission(id) {
       requireParentPin('Xóa Nhiệm vụ Hằng Ngày', () => {
@@ -1615,7 +1826,13 @@
         showToast('Đã xóa nhiệm vụ hằng ngày.', '🗑️');
       });
     }
-    function resetDailyMissions() { appState.missions.forEach(m => m.done = false); saveState(); renderMissions(); renderDash(); showToast('Đã làm mới nhiệm vụ ngày!', '🔄'); }
+    function resetDailyMissions() {
+      requireParentPin('Làm mới danh sách Nhiệm vụ Hằng Ngày', () => {
+        appState.missions.forEach(m => { m.done = false; m.rewardedDate = null; });
+        saveState(); renderMissions(); renderDash();
+        showToast('Đã làm mới nhiệm vụ ngày!', '🔄');
+      });
+    }
 
     function toggleWeeklyMission(id, evt) {
       const w = appState.weeklyMissions.find(x => x.id === id); if (!w) return;
@@ -1626,12 +1843,17 @@
       requireParentPin('Xác nhận hoàn thành / bỏ tích Nhiệm vụ Tuần Khó', () => {
         w.done = intendedState;
         if (w.done) {
-          appState.weeklyDoneTotal++;
-          playSound('fanfare'); fireConfetti();
-          grantRewards({ xp: 120, coins: 120 }, evt);
-          showToast('Đỉnh quá! Bố đã xác nhận hoàn thành Nhiệm vụ Tuần Khó! 👑', '⭐');
+          if (!w.rewarded) {
+            w.rewarded = true;
+            appState.weeklyDoneTotal++;
+            playSound('fanfare'); fireConfetti();
+            grantRewards({ xp: 120, coins: 120 }, evt);
+            showToast('Đỉnh quá! Bố đã xác nhận hoàn thành Nhiệm vụ Tuần Khó! 👑', '⭐');
+          } else {
+            saveState(); renderShopAndTrophies();
+            showToast('Nhiệm vụ Tuần này đã cộng thưởng trước đó rồi!', '👑');
+          }
         } else {
-          if (appState.weeklyDoneTotal > 0) appState.weeklyDoneTotal--;
           saveState(); renderShopAndTrophies();
         }
         renderMissions();
@@ -1657,7 +1879,7 @@
     }
     function resetWeeklyMissions() {
       requireParentPin('Làm mới danh sách Nhiệm vụ Tuần Khó sang tuần mới', () => {
-        appState.weeklyMissions.forEach(w => w.done = false);
+        appState.weeklyMissions.forEach(w => { w.done = false; w.rewarded = false; });
         saveState(); renderMissions();
         showToast('Đã mở tuần thử thách mới!', '👑');
       });
@@ -1693,7 +1915,11 @@
           if (!tIsBreak) {
             document.getElementById('timer-status').textContent = 'Hoàn thành! 🎉';
             appState.focusSessions++; fireConfetti();
-            grantRewards({ xp: 40, coins: 25 });
+            const ds = ensureDailyStats();
+            const canEarnFocus = (ds.focusRewarded || 0) < 2;
+            if (canEarnFocus) ds.focusRewarded = (ds.focusRewarded || 0) + 1;
+            grantRewards({ xp: 40, coins: canEarnFocus ? 25 : 0 });
+            if (!canEarnFocus) showToast('Hôm nay con đã nhận đủ 2 lượt Xu từ Đồng hồ Tập trung rồi — vẫn cộng +40 XP nhé!', '⏱️');
           } else {
             document.getElementById('timer-status').textContent = 'Hết giờ nghỉ!';
             showToast('Hết giờ giải lao 5 phút rồi! Quay lại học thôi nào!', '⏰');
@@ -1778,11 +2004,21 @@
 
       const fb = document.getElementById('sp-feedback');
       if (pct >= 70) {
-        fb.textContent = pct >= 85 ? '🌟 Tuyệt đỉnh! Phát âm siêu tự tin như người bản xứ!' : '👏 Rất tốt! Con chú ý đọc rõ thêm các từ màu cam nhé!';
+        const firstPass = !appState.spokenDone.includes(p.id);
+        const firstHigh = pct >= 85 && !appState.spokenHigh.includes(p.id);
+        if (firstPass) appState.spokenDone.push(p.id);
+        if (firstHigh) appState.spokenHigh.push(p.id);
         playSound('fanfare'); fireConfetti();
-        if (!appState.spokenDone.includes(p.id)) appState.spokenDone.push(p.id);
-        if (pct >= 85 && !appState.spokenHigh.includes(p.id)) appState.spokenHigh.push(p.id);
-        grantRewards({ xp: pct >= 85 ? 35 : 25, coins: pct >= 85 ? 25 : 15 });
+        if (firstPass) {
+          fb.textContent = pct >= 85 ? '🌟 Tuyệt đỉnh! Phát âm siêu tự tin như người bản xứ!' : '👏 Rất tốt! Đạt ≥85% để nhận thêm thưởng nâng hạng nhé!';
+          grantRewards({ xp: pct >= 85 ? 35 : 25, coins: pct >= 85 ? 25 : 15 });
+        } else if (firstHigh) {
+          fb.textContent = '🌟 Quá đỉnh! Con vừa nâng hạng phát âm lên ≥85% (+10 XP, +10 Xu thưởng thêm)!';
+          grantRewards({ xp: 10, coins: 10 });
+        } else {
+          fb.textContent = '👏 Luyện tập rất tốt! Bài này con đã nhận thưởng rồi, thử sang bài mới để nhận thêm Xu nhé!';
+          saveState();
+        }
         renderSpeaking();
       } else {
         fb.textContent = '💪 Cố lên nào! Con bấm "Nghe chậm 0.75x" rồi đọc to, rõ từng từ lại nhé!';
@@ -1859,10 +2095,18 @@
       const prompt = document.getElementById('essay-prompt-select').value;
       appState.essays.unshift({ prompt, text, date: new Date().toLocaleDateString('vi-VN') });
       ta.value = '';
+      const ds = ensureDailyStats();
+      const canReward = ds.essaysRewarded < 1;
+      if (canReward) ds.essaysRewarded++;
       playSound('fanfare'); fireConfetti();
-      grantRewards({ xp: 30, coins: 20 }, evt);
+      if (canReward) {
+        grantRewards({ xp: 30, coins: 20 }, evt);
+        showToast('Đã lưu vào Sổ Tay Văn Hay! (+30 XP, +20 Xu)', '📖');
+      } else {
+        checkMilestones(); saveState(); renderHeader(); renderShopAndTrophies();
+        showToast('Đã lưu thêm bài văn mới! (Hôm nay đã nhận thưởng Xu bài văn rồi nhé)', '📖');
+      }
       renderVietSection();
-      showToast('Đã lưu vào Sổ Tay Văn Hay! (+30 XP, +20 Xu)', '📖');
     }
 
     function renderFlashcards() {
@@ -1899,11 +2143,25 @@
       document.getElementById('game-result').classList.add('hidden');
       document.getElementById('menu-highscore').textContent = appState.highScore;
       document.getElementById('menu-games-played').textContent = appState.gamesPlayed;
+      const ds = ensureDailyStats();
+      const rem = Math.max(0, 3 - ds.gamesRewarded);
+      const capEl = document.getElementById('menu-game-cap');
+      if (capEl) capEl.textContent = `Lượt nhận Xu hôm nay: ${rem}/3`;
     }
     function startGame(mode) {
+      if (isScreenTimeLimitReached()) {
+        openEyeCareModal(true);
+        return;
+      }
       let pool = mode === 'all' ? [...QUIZ_BANK] : QUIZ_BANK.filter(q => q.cat === mode);
       pool.sort(() => Math.random() - 0.5);
-      game = { mode, qs: pool.slice(0, 10), idx: 0, score: 0, correct: 0, combo: 0, maxCombo: 0, locked: false, tId: null, tLeft: 100 };
+      // Anti-mapping: shuffle answer options A/B/C/D for every question!
+      const shuffledQs = pool.slice(0, 10).map(orig => {
+        const pairs = orig.opts.map((text, i) => ({ text, isAns: i === orig.ans }));
+        pairs.sort(() => Math.random() - 0.5);
+        return { ...orig, opts: pairs.map(p => p.text), ans: pairs.findIndex(p => p.isAns) };
+      });
+      game = { mode, qs: shuffledQs, idx: 0, score: 0, correct: 0, combo: 0, maxCombo: 0, locked: false, tId: null, tLeft: 100 };
       document.getElementById('game-menu').classList.add('hidden');
       document.getElementById('game-result').classList.add('hidden');
       document.getElementById('game-arena').classList.remove('hidden');
@@ -1967,8 +2225,11 @@
       clearInterval(game.tId);
       const acc = Math.round((game.correct / game.qs.length) * 100);
       const grade = acc >= 90 ? 'S' : acc >= 70 ? 'A' : 'B';
-      const xpGain = Math.max(20, game.correct * 8 + (grade === 'S' ? 25 : 0));
-      const coinGain = Math.max(10, game.correct * 4 + (grade === 'S' ? 20 : 0));
+      const ds = ensureDailyStats();
+      const canEarnGameCoins = ds.gamesRewarded < 3 && acc >= 50;
+      if (canEarnGameCoins) ds.gamesRewarded++;
+      const xpGain = acc >= 50 ? Math.max(15, game.correct * 8 + (grade === 'S' ? 25 : 0)) : game.correct * 3;
+      const coinGain = canEarnGameCoins ? (game.correct * 4 + (grade === 'S' ? 15 : 0)) : 0;
 
       appState.gamesPlayed++;
       if (game.score > appState.highScore) appState.highScore = game.score;
@@ -1984,7 +2245,7 @@
       document.getElementById('res-acc').textContent = `${acc}%`;
       document.getElementById('res-xp').textContent = `+${xpGain}`;
       document.getElementById('res-coins').textContent = `+${coinGain}`;
-      document.getElementById('res-subtitle').textContent = grade === 'S' ? 'Đỉnh cao Xạ Thủ! Trí nhớ siêu phàm!' : 'Rất tốt! Luyện thêm 1 trận để lên hạng S nhé!';
+      document.getElementById('res-subtitle').textContent = acc < 50 ? 'Cố gắng đạt ≥50% chính xác để nhận thưởng Xu nhé!' : (!canEarnGameCoins ? 'Hôm nay con đã nhận đủ 3 lượt Xu từ Game rồi — vẫn cộng XP và giữ kỷ lục nhé!' : (grade === 'S' ? 'Đỉnh cao Xạ Thủ! Trí nhớ siêu phàm!' : 'Rất tốt! Luyện thêm 1 trận để lên hạng S nhé!'));
       playSound('fanfare'); fireConfetti();
       grantRewards({ xp: xpGain, coins: coinGain });
     }
@@ -2591,6 +2852,251 @@
     }
 
     // =========================================================================
+    // 13B. HK1 EXAM BOSS CAMPAIGN & DAD COIN ADJUSTMENT
+    // =========================================================================
+    function goToHk1Section() {
+      switchTab('missions');
+      setTimeout(() => {
+        document.getElementById('hk1-boss-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 80);
+    }
+
+    function renderHk1Boss() {
+      const scores = appState.hk1Scores || {};
+      const gradedCount = HK1_SUBJECTS.filter(s => scores[s.id]).length;
+      const highCount = HK1_SUBJECTS.filter(s => ['10', '9.5', '9'].includes(scores[s.id])).length;
+
+      const homeProg = document.getElementById('home-hk1-progress');
+      if (homeProg) homeProg.textContent = `${gradedCount}/7 môn đã chốt điểm`;
+
+      const chestBadge = document.getElementById('hk1-chest-badge');
+      if (chestBadge) {
+        if (appState.hk1ChestClaimed) {
+          chestBadge.innerHTML = '🏆 ĐÃ MỞ RƯƠNG BẤT BẠI (+300 Xu)!';
+          chestBadge.className = 'px-3.5 py-2 rounded-2xl bg-emerald-500/20 border border-emerald-400 text-xs font-extrabold text-emerald-700 dark:text-emerald-300 shrink-0 text-center';
+        } else if (highCount === 7) {
+          chestBadge.innerHTML = '<button onclick="claimHk1Chest(event)" class="btn-bounce px-3 py-1 rounded-xl bg-gradient-to-r from-amber-500 to-pink-500 text-white font-extrabold shadow">🎁 MỞ RƯƠNG BẤT BẠI (+300 Xu)!</button>';
+        } else {
+          chestBadge.textContent = `🎁 Rương Bất Bại: ${highCount}/7 môn ≥ 9`;
+        }
+      }
+
+      const grid = document.getElementById('hk1-subjects-grid');
+      if (!grid) return;
+      const labelMap = { '10': '🌟 10 điểm (+150 Xu)', '9.5': '✨ 9.5 điểm (+100 Xu)', '9': '👏 9 điểm (+50 Xu)', 'other': '💪 Dưới 9 (Cố lên!)' };
+      grid.innerHTML = HK1_SUBJECTS.map(sub => {
+        const sc = scores[sub.id] || '';
+        const isHigh = ['10', '9.5', '9'].includes(sc);
+        return `
+          <div class="p-3.5 rounded-2xl border flex flex-col justify-between gap-2.5 ${
+            sc === '10' ? 'bg-amber-400/20 border-amber-400' : isHigh ? 'bg-emerald-500/10 border-emerald-400/50' : 'bg-white/80 dark:bg-slate-900/70 border-slate-200 dark:border-slate-800'
+          }">
+            <div>
+              <div class="flex items-center justify-between gap-1">
+                <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full ${sub.stage === 1 ? 'bg-sky-500/15 text-sky-700 dark:text-sky-300' : 'bg-rose-500/15 text-rose-700 dark:text-rose-300'}">Chặng ${sub.stage} • ${sub.date}</span>
+                <span class="text-xl">${sub.icon}</span>
+              </div>
+              <div class="font-extrabold text-sm mt-1.5">${sub.name}</div>
+              <div class="text-xs font-bold mt-0.5 ${sc ? 'text-violet-700 dark:text-amber-300' : 'text-slate-400'}">${sc ? labelMap[sc] : '⏳ Chưa chốt điểm'}</div>
+            </div>
+            <select onchange="onSelectHk1Score('${sub.id}', this)" class="w-full px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-bold cursor-pointer">
+              <option value="" ${sc === '' ? 'selected' : ''}>-- Bố chọn điểm --</option>
+              <option value="10" ${sc === '10' ? 'selected' : ''}>🌟 10 điểm (+150 Xu)</option>
+              <option value="9.5" ${sc === '9.5' ? 'selected' : ''}>✨ 9.5 điểm (+100 Xu)</option>
+              <option value="9" ${sc === '9' ? 'selected' : ''}>👏 9 điểm (+50 Xu)</option>
+              <option value="other" ${sc === 'other' ? 'selected' : ''}>💪 Dưới 9 điểm</option>
+            </select>
+          </div>`;
+      }).join('');
+    }
+
+    function onSelectHk1Score(subId, selectEl) {
+      const newVal = selectEl.value;
+      const oldVal = (appState.hk1Scores && appState.hk1Scores[subId]) || '';
+      // Revert UI immediately until PIN is verified
+      selectEl.value = oldVal;
+      const sub = HK1_SUBJECTS.find(s => s.id === subId);
+      requireParentPin(`Chốt điểm thi HK1 môn ${sub ? sub.name : ''}`, () => {
+        if (!appState.hk1Scores) appState.hk1Scores = {};
+        if (!appState.hk1Rewarded) appState.hk1Rewarded = {};
+        const rewardTable = { '10': { coins: 150, xp: 80 }, '9.5': { coins: 100, xp: 60 }, '9': { coins: 50, xp: 40 } };
+        const prevReward = appState.hk1Rewarded[subId] || { coins: 0, xp: 0 };
+        const nextReward = rewardTable[newVal] || { coins: 0, xp: 0 };
+
+        appState.hk1Scores[subId] = newVal;
+        const deltaCoins = Math.max(0, nextReward.coins - prevReward.coins);
+        const deltaXp = Math.max(0, nextReward.xp - prevReward.xp);
+
+        if (deltaCoins > 0 || deltaXp > 0) {
+          appState.hk1Rewarded[subId] = {
+            coins: Math.max(prevReward.coins, nextReward.coins),
+            xp: Math.max(prevReward.xp, nextReward.xp),
+          };
+          playSound('fanfare'); fireConfetti();
+          grantRewards({ xp: deltaXp, coins: deltaCoins });
+          showToast(`Chúc mừng môn ${sub.name} đạt ${newVal} điểm! (+${deltaCoins} Xu, +${deltaXp} XP)`, '🏆');
+        } else {
+          saveState();
+          showToast(`Đã cập nhật điểm môn ${sub.name}.`, '📝');
+        }
+        renderHk1Boss();
+      });
+    }
+
+    function claimHk1Chest(evt) {
+      if (appState.hk1ChestClaimed) return;
+      const scores = appState.hk1Scores || {};
+      const highCount = HK1_SUBJECTS.filter(s => ['10', '9.5', '9'].includes(scores[s.id])).length;
+      if (highCount < 7) return showToast('Cần đủ 7/7 môn đạt từ 9 điểm trở lên để mở Rương Bất Bại!', '🔒');
+      appState.hk1ChestClaimed = true;
+      celebrateQueue.push({
+        icon: '🏆',
+        badge: 'MỞ RƯƠNG BẤT BẠI HK1!',
+        title: 'Đặc Vụ Miru Bất Bại 7/7 Môn!',
+        desc: 'Chúc mừng con giữ vững phong độ đỉnh cao 7/7 môn ≥ 9 điểm! Nhận ngay +300 Xu, +200 XP và đặc quyền Nâng Cấp Món tại tiệc Ông Chú Hàn Quốc!'
+      });
+      grantRewards({ xp: 200, coins: 300 }, evt);
+      renderHk1Boss();
+    }
+
+    function dadAdjustCoins(e) {
+      e.preventDefault();
+      if (!parentModeOn) return;
+      const deltaEl = document.getElementById('dad-coin-delta');
+      const noteEl = document.getElementById('dad-coin-note');
+      const delta = parseInt(deltaEl.value, 10);
+      if (isNaN(delta) || delta === 0) return showToast('Vui lòng nhập số Xu khác 0.', '⚠️');
+      appState.coins = Math.max(0, appState.coins + delta);
+      if (delta > 0) appState.totalCoinsEarned += delta;
+      deltaEl.value = '';
+      const note = noteEl.value.trim();
+      noteEl.value = '';
+      checkMilestones();
+      saveState(); renderHeader(); renderShopAndTrophies();
+      playSound(delta > 0 ? 'coin' : 'chime');
+      showToast(`Đã ${delta > 0 ? 'cộng +' + delta : 'trừ ' + delta} Xu${note ? ' (' + note + ')' : ''}!`, '💰');
+    }
+
+    // =========================================================================
+    // 13C. EYE-CARE GUARDIAN & LIFE/HEALTH FACT REMINDERS
+    // =========================================================================
+    const LIFE_HEALTH_FACTS = FACTS.filter(f => f.cat === 'Sức khỏe & Đời sống');
+    let currentEyeTipIdx = Math.floor(Math.random() * LIFE_HEALTH_FACTS.length);
+    let eyeCareInterval = null;
+    let limitPopupShown = false;
+
+    function isScreenTimeLimitReached() {
+      const ds = ensureDailyStats();
+      return (ds.activeSeconds || 0) >= ((ds.timeLimitMins || 45) * 60);
+    }
+
+    function updateScreenTimeUI() {
+      const ds = ensureDailyStats();
+      const usedMins = Math.floor((ds.activeSeconds || 0) / 60);
+      const limitMins = ds.timeLimitMins || 45;
+      const el = document.getElementById('hdr-screentime');
+      if (el) el.textContent = `${usedMins}/${limitMins}p`;
+    }
+
+    function renderEyeCareTip() {
+      const tip = LIFE_HEALTH_FACTS[currentEyeTipIdx % LIFE_HEALTH_FACTS.length];
+      document.getElementById('ec-emoji').textContent = tip.emoji;
+      document.getElementById('ec-fact-title').textContent = tip.title;
+      document.getElementById('ec-fact-vi').textContent = tip.vi;
+      document.getElementById('ec-fact-en').textContent = tip.en;
+    }
+
+    function showNextEyeCareTip() {
+      currentEyeTipIdx = (currentEyeTipIdx + 1) % LIFE_HEALTH_FACTS.length;
+      renderEyeCareTip();
+      playSound('chime');
+    }
+
+    function openEyeCareModal(isLimitHit = false) {
+      const ds = ensureDailyStats();
+      const usedMins = Math.floor((ds.activeSeconds || 0) / 60);
+      const limitMins = ds.timeLimitMins || 45;
+      const limitReached = isLimitHit || isScreenTimeLimitReached();
+
+      currentEyeTipIdx = (currentEyeTipIdx + 1) % LIFE_HEALTH_FACTS.length;
+      renderEyeCareTip();
+
+      document.getElementById('ec-used-mins').textContent = usedMins;
+      document.getElementById('ec-limit-mins').textContent = limitMins;
+
+      const badge = document.getElementById('ec-badge');
+      const title = document.getElementById('ec-title');
+      const unlockBtn = document.getElementById('ec-unlock-btn');
+      const okBtn = document.getElementById('ec-ok-btn');
+
+      if (limitReached) {
+        badge.textContent = '🛑 ĐÃ HẾT GIỜ DÙNG WEB HÔM NAY';
+        badge.className = 'px-3 py-1 rounded-full text-[11px] font-extrabold uppercase bg-rose-500/20 text-rose-600 dark:text-rose-300 border border-rose-400/40';
+        title.textContent = 'Đặc Vụ ơi, đến giờ rời màn hình nghỉ mắt rồi!';
+        okBtn.textContent = 'Đóng & Nghỉ mắt 👁️';
+        unlockBtn.classList.remove('hidden');
+      } else {
+        badge.textContent = '👁️ BẢO VỆ MẮT & BÍ KÍP SỐNG KHỎE';
+        badge.className = 'px-3 py-1 rounded-full text-[11px] font-extrabold uppercase bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-400/40';
+        title.textContent = 'Nhìn ra xa 20 giây cho mắt sáng khỏe nhé!';
+        okBtn.textContent = 'Con đã nhớ! ✅';
+        unlockBtn.classList.add('hidden');
+      }
+
+      const m = document.getElementById('eyecare-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+      playSound('chime');
+    }
+
+    function closeEyeCareModal() {
+      const m = document.getElementById('eyecare-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+    }
+
+    function dadExtendScreenTime() {
+      requireParentPin('Mở thêm +15 phút sử dụng web hôm nay', () => {
+        const ds = ensureDailyStats();
+        ds.timeLimitMins = (ds.timeLimitMins || 45) + 15;
+        limitPopupShown = false;
+        saveState();
+        updateScreenTimeUI();
+        closeEyeCareModal();
+        showToast(`Bố đã mở thêm +15 phút (Tổng hôm nay: ${ds.timeLimitMins} phút)!`, '⏱️');
+      });
+    }
+
+    function startEyeCareTracker() {
+      updateScreenTimeUI();
+      clearInterval(eyeCareInterval);
+      // Tick every 5 seconds while the browser tab is active
+      eyeCareInterval = setInterval(() => {
+        if (document.hidden) return;
+        const ds = ensureDailyStats();
+        ds.activeSeconds = (ds.activeSeconds || 0) + 5;
+        const usedMins = Math.floor(ds.activeSeconds / 60);
+        const limitMins = ds.timeLimitMins || 45;
+        updateScreenTimeUI();
+
+        // Save every 30 seconds
+        if (ds.activeSeconds % 30 === 0) saveState();
+
+        // Gentle eye-rest + life-fact reminder every 20 minutes (before limit)
+        if (usedMins > 0 && usedMins < limitMins && usedMins % 20 === 0 && ds.lastBreakMin !== usedMins) {
+          ds.lastBreakMin = usedMins;
+          saveState();
+          openEyeCareModal(false);
+        }
+
+        // Daily screen-time limit reached
+        if (ds.activeSeconds >= limitMins * 60 && !limitPopupShown) {
+          limitPopupShown = true;
+          saveState();
+          openEyeCareModal(true);
+        }
+      }, 5000);
+    }
+
+    // =========================================================================
     // 14. INITIALIZATION
     // =========================================================================
     function initApp() {
@@ -2612,6 +3118,7 @@
       renderCreative();
       updateParentModeUI();
       renderShopAndTrophies();
+      startEyeCareTracker();
       switchTab('home');
     }
 
