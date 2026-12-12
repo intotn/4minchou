@@ -272,7 +272,7 @@
             💡 <strong>Mẹo họa sĩ:</strong> <span id="dm-tip">...</span>
           </div>
           <button id="btn-complete-drawing" onclick="completeCurrentDrawing(event)" class="btn-bounce w-full py-3.5 rounded-2xl bg-gradient-to-r from-pink-500 via-violet-500 to-sky-500 text-white font-extrabold text-sm shadow-lg">
-            ✅ Con đã vẽ xong! (+40 XP, +25 Xu)
+            🔒 Bố xác nhận con đã vẽ xong (+40 XP, +25 Xu)
           </button>
         </div>
       </div>
@@ -422,7 +422,7 @@
       <div class="glass-card rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h3 class="text-lg font-extrabold">📚 Kho 80 Bí Mật Kỳ Thú (<span id="fact-learned-cnt">0</span>/80 đã nhớ)</h3>
+            <h3 class="text-lg font-extrabold">📚 Kho 90 Bí Mật Kỳ Thú (<span id="fact-learned-cnt">0</span>/90 đã nhớ)</h3>
             <p class="text-xs text-slate-500 dark:text-slate-400">Lọc theo chủ đề hoặc bấm thẻ bất kỳ để đọc, nghe phát âm Anh-Mỹ và tích Xu!</p>
           </div>
           <div id="fact-cat-filters" class="flex items-center gap-1.5 overflow-x-auto scroll-thin pb-1 sm:pb-0"></div>
@@ -996,6 +996,16 @@
       { id: 'f78', cat: 'Sức khỏe & Đời sống', emoji: '💧', title: 'Uống đủ nước lọc giúp não tỉnh táo và tập trung', en: 'Your brain is mostly water! Drinking water helps you focus better!', vi: 'Hơn 70% bộ não là nước! Uống từng ngụm nước lọc đều đặn mỗi ngày giúp đầu óc hết mệt mỏi, tính toán nhanh hơn và da dẻ khỏe khoắn!', vocab: ['water: nước lọc', 'focus: tập trung'] },
       { id: 'f79', cat: 'Sức khỏe & Đời sống', emoji: '🧼', title: 'Rửa tay bằng xà phòng 20 giây đánh bay vi khuẩn', en: 'Washing hands with soap for 20 seconds keeps germs far away!', vi: 'Rửa tay kỹ với xà phòng trước khi ăn và sau khi đi ngoài về (lâu bằng hát 2 lần bài Happy Birthday) giúp loại bỏ hầu hết vi khuẩn gây bệnh!', vocab: ['soap: xà phòng', 'germs: vi khuẩn'] },
       { id: 'f80', cat: 'Sức khỏe & Đời sống', emoji: '🥦', title: 'Ăn rau xanh và trái cây tạo "áo giáp" miễn dịch', en: 'Colorful veggies and fruits give you vitamins to stay strong!', vi: 'Rau xanh và trái cây tươi chứa hàng loạt Vitamin tự nhiên giúp cơ thể tạo lớp khiên khỏe mạnh, ít bị ốm vặt mùa thi!', vocab: ['fruit: trái cây', 'strong: khỏe mạnh'] },
+      { id: 'f81', cat: 'Sức khỏe & Đời sống', emoji: '🍳', title: 'Ăn sáng đầy đủ giúp bộ não bật chế độ "siêu tốc"', en: 'A healthy breakfast gives your brain energy for school all morning!', vi: 'Bữa sáng là bữa ăn quan trọng nhất trong ngày! Ăn sáng đầy đủ giúp con không bị đói mệt, tập trung nghe giảng và làm bài nhanh hơn hẳn.', vocab: ['breakfast: bữa sáng', 'energy: năng lượng'] },
+      { id: 'f82', cat: 'Sức khỏe & Đời sống', emoji: '🏃', title: 'Vận động 30 phút mỗi ngày giúp xương chắc và cao nhanh', en: 'Running, jumping, and stretching help you grow taller and happier!', vi: 'Chạy bộ, nhảy dây hoặc vươn vai thể dục mỗi ngày giúp kích thích xương dài ra, máu lưu thông tốt và giải tỏa căng thẳng sau giờ học!', vocab: ['stretch: vươn vai', 'happier: vui vẻ hơn'] },
+      { id: 'f83', cat: 'Sức khỏe & Đời sống', emoji: '🦷', title: 'Đánh răng 2 lần mỗi ngày để giữ nụ cười sáng bóng', en: 'Brush your teeth morning and night to keep cavities away!', vi: 'Vi khuẩn sâu răng rất thích đồ ngọt còn sót lại ban đêm. Đánh răng kỹ sáng và tối (2 phút mỗi lần) giúp răng chắc khỏe không bị đau!', vocab: ['teeth: răng', 'brush: chải/đánh'] },
+      { id: 'f84', cat: 'Sức khỏe & Đời sống', emoji: '🍬', title: 'Hạn chế nước ngọt có ga và bánh kẹo quá ngọt', en: 'Too much sugar makes you tired quickly. Choose water or fresh fruit!', vi: 'Uống nhiều nước ngọt có ga dễ gây sâu răng, béo phì và làm cơ thể nhanh mệt. Nước lọc, sữa tươi và trái cây tươi luôn là lựa chọn số 1!', vocab: ['sugar: đường', 'tired: mệt mỏi'] },
+      { id: 'f85', cat: 'Sức khỏe & Đời sống', emoji: '🎧', title: 'Không mở tai nghe quá to để bảo vệ đôi tai tinh anh', en: 'Keep headphone volume safe so your ears stay healthy forever!', vi: 'Nghe tai nghe quá to và quá lâu sẽ làm mỏi và giảm thính lực. Hãy mở âm lượng vừa đủ nghe (dưới 60%) và cho tai nghỉ ngơi thường xuyên nhé!', vocab: ['volume: âm lượng', 'ears: đôi tai'] },
+      { id: 'f86', cat: 'Sức khỏe & Đời sống', emoji: '🪖', title: 'Luôn đội mũ bảo hiểm cài quai chắc chắn khi đi xe máy', en: 'Always wear a helmet and buckle the strap when riding a motorbike!', vi: 'Mũ bảo hiểm giống như "chiếc khiên" bảo vệ bộ não thông minh của con. Lên xe là đội mũ và cài quai vừa khít ngay nhé!', vocab: ['helmet: mũ bảo hiểm', 'safe: an toàn'] },
+      { id: 'f87', cat: 'Sức khỏe & Đời sống', emoji: '☀️', title: 'Tắm nắng sớm 10–15 phút giúp cơ thể tự tạo Vitamin D', en: 'Gentle morning sunlight helps your body make Vitamin D for strong bones!', vi: 'Ánh nắng dịu nhẹ buổi sáng (trước 9h) giúp da tổng hợp Vitamin D tự nhiên, hỗ trợ hấp thụ Canxi từ sữa để con cao lớn nhanh hơn!', vocab: ['morning: buổi sáng', 'bones: xương'] },
+      { id: 'f88', cat: 'Sức khỏe & Đời sống', emoji: '🧹', title: 'Bàn học gọn gàng giúp đầu óc suy nghĩ rõ ràng hơn', en: 'A tidy desk helps your mind stay calm and find things super fast!', vi: 'Khi sách vở, bút thước được xếp ngăn nắp, bộ não không bị rối mắt và con sẽ tìm đồ dùng học tập nhanh gấp đôi!', vocab: ['tidy: gọn gàng', 'desk: bàn học'] },
+      { id: 'f89', cat: 'Sức khỏe & Đời sống', emoji: '🌬️', title: 'Hít thở sâu 3 lần khi gặp bài khó hoặc thấy hồi hộp', en: 'Take three slow deep breaths to calm your mind before a test!', vi: 'Khi vào phòng thi hoặc gặp câu đố khó, hãy hít sâu bằng mũi 4 giây rồi thở ra chậm rãi—não sẽ có thêm oxy để bình tĩnh và sáng suốt ngay!', vocab: ['deep breath: hít thở sâu', 'calm: bình tĩnh'] },
+      { id: 'f90', cat: 'Sức khỏe & Đời sống', emoji: '🛏️', title: 'Rời màn hình trước khi ngủ 30 phút để ngủ thật ngon', en: 'Put screens away 30 minutes before bed for deep, restful sleep!', vi: 'Ánh sáng xanh từ màn hình đánh lừa bộ não rằng vẫn còn ban ngày, làm con khó ngủ. Tắt máy sớm và đọc vài trang sách giúp ngủ sâu hơn hẳn!', vocab: ['screen: màn hình', 'deep sleep: giấc ngủ sâu'] },
     ];
 
     const SPEAKING_PROMPTS = [
@@ -2193,7 +2203,7 @@
       clearInterval(game.tId);
       const bar = document.getElementById('g-timer-bar'); bar.style.width = '100%';
       game.tId = setInterval(() => {
-        game.tLeft -= 0.7; bar.style.width = `${Math.max(0, game.tLeft)}%`;
+        game.tLeft -= 0.45; bar.style.width = `${Math.max(0, game.tLeft)}%`;
         if (game.tLeft <= 0) { clearInterval(game.tId); shootTgt(-1); }
       }, 100);
     }
@@ -2429,7 +2439,7 @@
                 ? 'bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-400/40'
                 : 'bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow'
             }">
-              ${done ? '✅ Đã hoàn thành dự án!' : '🎉 Con đã làm xong! (+45 XP, +30 Xu)'}
+              ${done ? '✅ Đã hoàn thành dự án!' : '🔒 Bố xác nhận đã làm xong (+45 XP, +30 Xu)'}
             </button>
           </div>`;
       }).join('');
@@ -2453,7 +2463,7 @@
 
       const done = appState.completedDrawings.includes(id);
       const btn = document.getElementById('btn-complete-drawing');
-      btn.textContent = done ? '✅ Con đã hoàn thành mẫu vẽ này!' : '✅ Con đã vẽ xong! (+40 XP, +25 Xu)';
+      btn.textContent = done ? '✅ Con đã hoàn thành mẫu vẽ này!' : '🔒 Bố xác nhận con đã vẽ xong (+40 XP, +25 Xu)';
       btn.className = done
         ? 'btn-bounce w-full py-3.5 rounded-2xl bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-400/40 font-extrabold text-sm'
         : 'btn-bounce w-full py-3.5 rounded-2xl bg-gradient-to-r from-pink-500 via-violet-500 to-sky-500 text-white font-extrabold text-sm shadow-lg';
@@ -2494,12 +2504,16 @@
       if (appState.completedDrawings.includes(activeDrawingId)) {
         return showToast('Con đã nhận thưởng mẫu vẽ này rồi! Thử vẽ mẫu mới nhé!', '🎨');
       }
-      appState.completedDrawings.push(activeDrawingId);
-      playSound('fanfare'); fireConfetti();
-      grantRewards({ xp: 40, coins: 25 }, evt);
-      renderCreative();
-      openDrawingModal(activeDrawingId);
-      showToast('Tuyệt vời! Họa sĩ nhí đã hoàn thành bức tranh! 🎨', '✨');
+      const d = DRAWINGS.find(x => x.id === activeDrawingId);
+      requireParentPin(`Xác nhận con đã vẽ xong "${d ? d.title : 'bức tranh'}"`, () => {
+        if (appState.completedDrawings.includes(activeDrawingId)) return;
+        appState.completedDrawings.push(activeDrawingId);
+        playSound('fanfare'); fireConfetti();
+        grantRewards({ xp: 40, coins: 25 }, evt);
+        renderCreative();
+        openDrawingModal(activeDrawingId);
+        showToast('Tuyệt vời! Bố đã xác nhận bức tranh của họa sĩ nhí! 🎨', '✨');
+      });
     }
 
     function toggleCraftStep(craftId, stepIdx) {
@@ -2515,11 +2529,20 @@
       if (appState.completedCrafts.includes(craftId)) {
         return showToast('Con đã hoàn thành dự án Handmade này rồi!', '✂️');
       }
-      appState.completedCrafts.push(craftId);
-      playSound('fanfare'); fireConfetti();
-      grantRewards({ xp: 45, coins: 30 }, evt);
-      renderCreative();
-      showToast('Khéo tay quá! Đã hoàn thành dự án Handmade! ✂️', '🎉');
+      const c = CRAFTS.find(x => x.id === craftId);
+      const savedSteps = appState.craftSteps[craftId] || [];
+      if (c && savedSteps.length < c.steps.length) {
+        playSound('wrong');
+        return showToast('Con hãy tích hoàn thành đủ cả 4 bước làm trước khi gọi Bố xác nhận nhé!', '✂️');
+      }
+      requireParentPin(`Xác nhận con đã làm xong "${c ? c.title : 'dự án Handmade'}"`, () => {
+        if (appState.completedCrafts.includes(craftId)) return;
+        appState.completedCrafts.push(craftId);
+        playSound('fanfare'); fireConfetti();
+        grantRewards({ xp: 45, coins: 30 }, evt);
+        renderCreative();
+        showToast('Khéo tay quá! Bố đã xác nhận hoàn thành dự án Handmade! ✂️', '🎉');
+      });
     }
 
     function askGeminiCraft() {
@@ -3081,7 +3104,7 @@
         if (ds.activeSeconds % 30 === 0) saveState();
 
         // Gentle eye-rest + life-fact reminder every 20 minutes (before limit)
-        if (usedMins > 0 && usedMins < limitMins && usedMins % 20 === 0 && ds.lastBreakMin !== usedMins) {
+        if (usedMins > 0 && usedMins < limitMins && usedMins % 15 === 0 && ds.lastBreakMin !== usedMins) {
           ds.lastBreakMin = usedMins;
           saveState();
           openEyeCareModal(false);
