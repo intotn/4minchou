@@ -306,7 +306,7 @@
         <button data-tab="home" onclick="switchTab('home')" class="nav-tab px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5"><span>🏠</span> Trang Chủ &amp; Fact</button>
         <button data-tab="missions" onclick="switchTab('missions')" class="nav-tab px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5"><span>🎯</span> Trạm Nhiệm Vụ</button>
         <button data-tab="language" onclick="switchTab('language')" class="nav-tab px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5"><span>🗣️</span> Đặc Vụ Ngôn Ngữ</button>
-        <button data-tab="game" onclick="switchTab('game')" class="nav-tab px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5"><span>🔫</span> Xạ Thủ &amp; Tư Duy</button>
+        <button data-tab="game" onclick="switchTab('game')" class="nav-tab px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5"><span>🔫</span> Xạ Thủ Đố Vui</button>
         <button data-tab="safety" onclick="switchTab('safety')" class="nav-tab px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5"><span>🛡️</span> Lá Chắn An Toàn</button>
         <button data-tab="creative" onclick="switchTab('creative')" class="nav-tab px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5"><span>✏️</span> Vẽ &amp; Handmade</button>
         <button data-tab="shop" onclick="switchTab('shop')" class="nav-tab px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5"><span>🎁</span> Cúp &amp; Đổi Quà</button>
@@ -351,18 +351,18 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="glass-card rounded-3xl p-4 flex flex-col justify-between gap-2">
           <div class="flex items-center justify-between text-xs font-extrabold text-slate-500 dark:text-slate-400"><span>NHIỆM VỤ HÔM NAY</span><span>📋</span></div>
-          <div class="text-2xl font-extrabold text-violet-600 dark:text-sky-300"><span id="dash-m-done">0</span>/<span id="dash-m-total">5</span></div>
+          <div class="text-2xl font-extrabold text-violet-600 dark:text-sky-300"><span id="dash-m-done">0</span>/<span id="dash-m-total">4</span></div>
           <button onclick="switchTab('missions')" class="btn-bounce py-1.5 rounded-xl bg-violet-500/15 text-violet-700 dark:text-violet-300 font-bold text-xs">Mở Nhiệm Vụ →</button>
         </div>
         <div class="glass-card rounded-3xl p-4 flex flex-col justify-between gap-2">
           <div class="flex items-center justify-between text-xs font-extrabold text-slate-500 dark:text-slate-400"><span>LUYỆN NÓI TIẾNG ANH</span><span>🎤</span></div>
-          <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-300"><span id="dash-speak-done">0</span>/15 bài</div>
+          <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-300"><span id="dash-speak-done">0</span>/12 câu</div>
           <button onclick="switchTab('language')" class="btn-bounce py-1.5 rounded-xl bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-bold text-xs">Luyện nói ngay →</button>
         </div>
         <div class="glass-card rounded-3xl p-4 flex flex-col justify-between gap-2">
           <div class="flex items-center justify-between text-xs font-extrabold text-slate-500 dark:text-slate-400"><span>KỶ LỤC XẠ THỦ</span><span>🎯</span></div>
           <div class="text-2xl font-extrabold text-pink-600 dark:text-pink-300"><span id="dash-highscore">0</span> điểm</div>
-          <button onclick="switchTab('game')" class="btn-bounce py-1.5 rounded-xl bg-pink-500/15 text-pink-700 dark:text-pink-300 font-bold text-xs">Đấu Trường Tư Duy →</button>
+          <button onclick="switchTab('game')" class="btn-bounce py-1.5 rounded-xl bg-pink-500/15 text-pink-700 dark:text-pink-300 font-bold text-xs">Toán Nhanh &amp; Logic →</button>
         </div>
         <div class="glass-card rounded-3xl p-4 flex flex-col justify-between gap-2 bg-gradient-to-br from-amber-400/15 to-pink-400/10">
           <div class="flex items-center justify-between text-xs font-extrabold text-amber-700 dark:text-amber-300"><span>QUÀ VỚI BỐ</span><span>🎁</span></div>
@@ -375,7 +375,7 @@
       <div class="glass-card rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h3 class="text-lg font-extrabold">📚 Kho 40 Bí Mật Song Ngữ (<span id="fact-learned-cnt">0</span>/40 đã nhớ)</h3>
+            <h3 class="text-lg font-extrabold">📚 Kho 70 Bí Mật Kỳ Thú (<span id="fact-learned-cnt">0</span>/70 đã nhớ)</h3>
             <p class="text-xs text-slate-500 dark:text-slate-400">Lọc theo chủ đề hoặc bấm thẻ bất kỳ để đọc, nghe phát âm Anh-Mỹ và tích Xu!</p>
           </div>
           <div id="fact-cat-filters" class="flex items-center gap-1.5 overflow-x-auto scroll-thin pb-1 sm:pb-0"></div>
@@ -471,7 +471,7 @@
       <!-- SUB-TAB 3A: SPEAKING -->
       <div id="lang-sub-speak" class="grid grid-cols-1 lg:grid-cols-12 gap-5">
         <div class="lg:col-span-4 glass-card rounded-3xl p-4 space-y-2.5 max-h-[540px] overflow-y-auto scroll-thin">
-          <div class="text-xs font-extrabold uppercase text-slate-500 dark:text-slate-400 px-1">Chọn bài nói (15 chủ đề Edupia 4+)</div>
+          <div class="text-xs font-extrabold uppercase text-slate-500 dark:text-slate-400 px-1">Chọn câu nói ngắn vui (12 chủ đề dễ)</div>
           <div id="speak-topic-list" class="space-y-2"></div>
         </div>
         <div class="lg:col-span-8 glass-card rounded-3xl p-5 sm:p-6 space-y-4">
@@ -563,7 +563,7 @@
       <div id="lang-sub-flash" class="hidden glass-card rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h3 class="text-lg font-extrabold">🃏 24 Thẻ Từ Vựng Song Ngữ (Edupia Lớp 4)</h3>
+            <h3 class="text-lg font-extrabold">🃏 24 Thẻ Từ Vựng Vui Nhộn (Dễ Nhớ)</h3>
             <p class="text-xs text-slate-500 dark:text-slate-400">Bấm vào thẻ để lật xem nghĩa tiếng Việt &amp; câu ví dụ, bấm loa để nghe phát âm chuẩn!</p>
           </div>
           <div id="flash-cat-filters" class="flex items-center gap-1.5 overflow-x-auto scroll-thin pb-1"></div>
@@ -578,7 +578,7 @@
     <section id="tab-game" class="tab-panel hidden space-y-5">
       <div id="game-menu" class="glass-card rounded-3xl p-6 sm:p-8 text-center space-y-6">
         <div class="space-y-2">
-          <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-pink-500/15 text-pink-600 dark:text-pink-300 border border-pink-400/30">🎯 ĐẤU TRƯỜNG PHẢN XẠ • MỤC TIÊU CHU VĂN AN</span>
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-pink-500/15 text-pink-600 dark:text-pink-300 border border-pink-400/30">🎯 ĐẤU TRƯỜNG PHẢN XẠ • KHÁM PHÁ TRI THỨC</span>
           <h2 class="text-2xl sm:text-3xl font-extrabold">Xạ Thủ Tri Thức</h2>
           <p class="text-sm text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">Bắn trúng mục tiêu năng lượng chứa đáp án đúng trước khi hết giờ! Kích hoạt <strong>COMBO x2, x3, x5</strong>, đạt hạng <strong>S</strong> để nhận thưởng XP &amp; Xu cực lớn!</p>
         </div>
@@ -587,19 +587,19 @@
             <div class="text-2xl">🌟</div><div class="font-extrabold text-sm">Tổng Hợp Đặc Vụ</div><div class="text-[11px] text-slate-500 dark:text-slate-400">10 câu ngẫu nhiên</div>
           </button>
           <button onclick="startGame('english')" class="btn-bounce p-4 rounded-2xl bg-sky-500/10 border border-sky-400/30 hover:border-sky-500 text-left space-y-1">
-            <div class="text-2xl">🇬🇧</div><div class="font-extrabold text-sm">Tiếng Anh Edupia 4</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Global Success &amp; Movers</div>
+            <div class="text-2xl">🇬🇧</div><div class="font-extrabold text-sm">Tiếng Anh Vui Nhộn</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Từ vựng &amp; câu ngắn dễ</div>
           </button>
           <button onclick="startGame('viet')" class="btn-bounce p-4 rounded-2xl bg-rose-500/10 border border-rose-400/30 hover:border-rose-500 text-left space-y-1">
             <div class="text-2xl">📖</div><div class="font-extrabold text-sm">Tiếng Việt Tinh Hoa</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Chính tả, thành ngữ, tu từ</div>
           </button>
           <button onclick="startGame('math')" class="btn-bounce p-4 rounded-2xl bg-amber-500/15 border border-amber-400/40 hover:border-amber-500 text-left space-y-1">
-            <div class="text-2xl">⚡</div><div class="font-extrabold text-sm">Đấu Trường Tư Duy</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Toán nhanh &amp; logic CVA</div>
+            <div class="text-2xl">⚡</div><div class="font-extrabold text-sm">Toán Nhanh &amp; Logic</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Đố mẹo tính nhanh vui</div>
           </button>
           <button onclick="startGame('science')" class="btn-bounce p-4 rounded-2xl bg-emerald-500/10 border border-emerald-400/30 hover:border-emerald-500 text-left space-y-1">
-            <div class="text-2xl">🔬</div><div class="font-extrabold text-sm">Khoa Học &amp; Đời Sống</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Vũ trụ, tự nhiên &amp; AI</div>
+            <div class="text-2xl">🔬</div><div class="font-extrabold text-sm">Bí Mật Kỳ Thú (25 câu)</div><div class="text-[11px] text-slate-500 dark:text-slate-400">Động vật, Anime, Vũ trụ &amp; AI</div>
           </button>
         </div>
-        <div class="text-xs font-bold text-slate-500 dark:text-slate-400">🏆 Kỷ lục: <span id="menu-highscore" class="text-pink-600 dark:text-pink-300 text-sm">0</span> điểm • Đã đấu <span id="menu-games-played">0</span> trận • Kho 60 câu hỏi</div>
+        <div class="text-xs font-bold text-slate-500 dark:text-slate-400">🏆 Kỷ lục: <span id="menu-highscore" class="text-pink-600 dark:text-pink-300 text-sm">0</span> điểm • Đã đấu <span id="menu-games-played">0</span> trận • Kho 70 câu đố vui</div>
       </div>
 
       <div id="game-arena" class="hidden rounded-3xl p-5 sm:p-6 bg-slate-900 text-white border-2 border-sky-400/40 shadow-2xl space-y-5 arena-crosshair">
@@ -836,66 +836,95 @@
       { lv: 6, name: 'Huyền Thoại', minXp: 2200 },
     ];
 
-    // 40 Bilingual Facts across 6 categories
+    // 70 Bilingual Bite-Sized Facts across 8 fun categories
     const FACTS = [
-      { id: 'f1', cat: 'Thiên nhiên', emoji: '🌡️', title: 'Tại sao mùa đông đôi khi nóng như mùa hè? (El Niño)', en: 'El Niño happens when Pacific Ocean water gets unusually warm. It weakens cold winter winds, making winter feel as warm as summer!', vi: 'El Niño xảy ra khi nước biển Thái Bình Dương nóng lên bất thường. Nó làm yếu gió mùa đông lạnh, khiến mùa đông đôi lúc nóng như mùa hè!', vocab: ['unusually: bất thường', 'weaken: làm yếu đi'] },
-      { id: 'f2', cat: 'Thiên nhiên', emoji: '⚡', title: 'Sấm và sét cái nào xảy ra trước?', en: 'Thunder and lightning happen at the exact same moment. We see lightning first because light travels much faster than sound.', vi: 'Sấm và sét xảy ra cùng một lúc! Ta thấy tia chớp trước vì ánh sáng truyền đi nhanh hơn âm thanh rất nhiều.', vocab: ['exact moment: cùng thời điểm', 'travel: di chuyển'] },
-      { id: 'f3', cat: 'Thiên nhiên', emoji: '🌈', title: 'Cầu vồng thực ra có hình tròn!', en: 'From the ground, a rainbow looks like an arch. However, from an airplane, you can see that a rainbow is actually a full circle!', vi: 'Đứng dưới đất ta thấy cầu vồng hình vòng cung, nhưng nhìn từ máy bay, cầu vồng thực sự là một vòng tròn hoàn chỉnh!', vocab: ['arch: vòng cung', 'full circle: vòng tròn đầy đủ'] },
-      { id: 'f4', cat: 'Thiên nhiên', emoji: '🐝', title: 'Ong mật nhảy múa để chỉ đường tìm hoa', en: 'Honeybees perform a special "waggle dance" in a figure-eight shape to tell their friends the exact direction and distance to sweet flowers.', vi: 'Ong mật thực hiện điệu nhảy lắc mông hình số 8 để báo cho đồng đội chính xác hướng và khoảng cách tới vườn hoa ngọt.', vocab: ['direction: phương hướng', 'distance: khoảng cách'] },
-      { id: 'f5', cat: 'Thiên nhiên', emoji: '🐙', title: 'Bạch tuộc có tới 3 trái tim và máu màu xanh', en: 'An octopus has three hearts and blue blood! Two hearts pump blood to the gills, and the third heart pumps it to the rest of the body.', vi: 'Bạch tuộc có tới 3 trái tim và máu màu xanh dương! Hai tim bơm máu đến mang, tim thứ ba bơm máu đi khắp cơ thể.', vocab: ['pump: bơm', 'gills: mang'] },
-      { id: 'f6', cat: 'Thiên nhiên', emoji: '☁️', title: 'Một đám mây trắng nặng bằng 100 con voi', en: 'A fluffy white cloud looks super light, but it can weigh up to 500 tons—as heavy as 100 elephants! It floats because the water droplets are tiny.', vi: 'Một đám mây trắng bồng bềnh có thể nặng tới 500 tấn—bằng 100 con voi! Nó bay được vì các giọt nước li ti trải rộng trong không khí.', vocab: ['fluffy: bồng bềnh', 'droplets: giọt nước nhỏ'] },
-      { id: 'f7', cat: 'Thiên nhiên', emoji: '🌳', title: 'Cây cối nói chuyện với nhau dưới lòng đất', en: 'Trees in a forest are connected underground by tiny fungi called the "Wood Wide Web". They share water and warn each other about insects!', vi: 'Cây trong rừng kết nối với nhau dưới lòng đất qua mạng lưới nấm gọi là "Internet của rừng". Chúng chia sẻ nước và báo động sâu bọ!', vocab: ['connected: kết nối', 'warn: cảnh báo'] },
-      { id: 'f8', cat: 'Vũ trụ', emoji: '🚀', title: 'Một ngày trên Sao Kim dài hơn một năm của nó', en: 'Venus spins so slowly that one full day on Venus is longer than one full year it takes to go around the Sun!', vi: 'Sao Kim tự quay chậm đến mức một ngày trên Sao Kim còn dài hơn cả một năm nó quay quanh Mặt Trời!', vocab: ['spin: tự quay', 'go around: quay quanh'] },
-      { id: 'f9', cat: 'Vũ trụ', emoji: '🌙', title: 'Dấu chân trên Mặt Trăng tồn tại hàng triệu năm', en: 'There is no wind or rain on the Moon. That means astronauts’ footprints will stay there untouched for millions of years!', vi: 'Trên Mặt Trăng không có gió hay mưa, nên dấu chân của các phi hành gia sẽ giữ nguyên vẹn hàng triệu năm!', vocab: ['astronaut: phi hành gia', 'footprint: dấu chân'] },
-      { id: 'f10', cat: 'Vũ trụ', emoji: '🪐', title: 'Sao Thổ nhẹ đến mức có thể nổi trên nước', en: 'Saturn is made mostly of gas. If you could find a giant bathtub big enough, Saturn would actually float on water!', vi: 'Sao Thổ cấu tạo chủ yếu từ khí nhẹ. Nếu có một bồn tắm khổng lồ đủ lớn, Sao Thổ sẽ nổi lềnh bềnh trên mặt nước!', vocab: ['mostly: chủ yếu', 'float: nổi'] },
-      { id: 'f11', cat: 'Vũ trụ', emoji: '☀️', title: 'Ánh sáng Mặt Trời mất 8 phút để tới Trái Đất', en: 'Sunlight travels at 300,000 kilometers per second, yet it still takes about 8 minutes and 20 seconds to reach our planet Earth.', vi: 'Ánh sáng bay nhanh 300.000 km mỗi giây nhưng vẫn mất 8 phút 20 giây mới từ Mặt Trời tới được Trái Đất.', vocab: ['reach: chạm tới', 'planet: hành tinh'] },
-      { id: 'f12', cat: 'Vũ trụ', emoji: '🌌', title: 'Trong vũ trụ hoàn toàn im lặng', en: 'Outer space is completely silent because there is no air to carry sound waves. Even a giant explosion makes no sound there!', vi: 'Ngoài vũ trụ im lặng tuyệt đối vì không có không khí để truyền sóng âm thanh. Ngay cả vụ nổ lớn cũng không phát ra tiếng!', vocab: ['silent: im lặng', 'sound waves: sóng âm'] },
-      { id: 'f13', cat: 'Vũ trụ', emoji: '🔴', title: 'Vì sao Sao Hỏa có màu đỏ?', en: 'Mars is called the Red Planet because its ground is covered in iron oxide—the exact same rust you see on old metal bikes!', vi: 'Sao Hỏa được gọi là Hành tinh Đỏ vì bề mặt phủ đầy oxit sắt—chính là lớp gỉ sắt màu đỏ cam ta thấy trên xe đạp cũ!', vocab: ['covered in: phủ đầy', 'rust: gỉ sắt'] },
-      { id: 'f14', cat: 'Vũ trụ', emoji: '☄️', title: 'Sao băng thực chất là hạt bụi vũ trụ', en: 'A shooting star is not a real star. It is a tiny piece of space dust burning brightly as it enters Earth’s atmosphere at super speed!', vi: 'Sao băng không phải ngôi sao thật mà là hạt bụi vũ trụ nhỏ xíu bốc cháy rực rỡ khi lao vào bầu khí quyển Trái Đất!', vocab: ['shooting star: sao băng', 'atmosphere: khí quyển'] },
-      { id: 'f15', cat: 'Cơ thể người', emoji: '😢', title: 'Tại sao con người lại khóc khi buồn hoặc vui?', en: 'Emotional tears carry stress chemicals out of your body. Crying is actually your brain’s natural superpower to calm down and feel better!', vi: 'Nước mắt cảm xúc giúp đẩy các chất gây căng thẳng ra khỏi cơ thể. Khóc thực chất là siêu năng lực tự nhiên giúp não dịu lại và nhẹ lòng hơn!', vocab: ['emotional: thuộc cảm xúc', 'calm down: bình tĩnh lại'] },
-      { id: 'f16', cat: 'Cơ thể người', emoji: '🧠', title: 'Bộ não tạo ra đủ điện để thắp sáng bóng đèn nhỏ', en: 'Your brain has about 86 billion neurons working together. When you are awake, it produces enough electricity to power a small LED bulb!', vi: 'Bộ não có khoảng 86 tỷ tế bào thần kinh làm việc cùng lúc. Khi tỉnh táo, não tạo ra đủ điện để thắp sáng một bóng đèn LED nhỏ!', vocab: ['awake: tỉnh táo', 'electricity: điện năng'] },
-      { id: 'f17', cat: 'Cơ thể người', emoji: '💓', title: 'Trái tim đập khoảng 100.000 lần mỗi ngày', en: 'Your heart is a super strong muscle. It beats around 100,000 times every single day without ever taking a vacation!', vi: 'Trái tim là cơ bắp siêu khỏe, đập khoảng 100.000 lần mỗi ngày mà không bao giờ xin nghỉ phép!', vocab: ['muscle: cơ bắp', 'vacation: kỳ nghỉ'] },
-      { id: 'f18', cat: 'Cơ thể người', emoji: '🥱', title: 'Tại sao thấy người khác ngáp mình cũng ngáp theo?', en: 'Contagious yawning happens because of "mirror neurons" in our brain. It shows that you have great empathy and care about others!', vi: 'Ngáp lây xảy ra nhờ "tế bào thần kinh gương" trong não. Điều đó chứng tỏ bạn là người giàu sự đồng cảm với mọi người xung quanh!', vocab: ['contagious: dễ lây', 'empathy: sự đồng cảm'] },
-      { id: 'f19', cat: 'Cơ thể người', emoji: '🦴', title: 'Em bé có nhiều xương hơn người lớn!', en: 'Babies are born with about 300 bones, while adults only have 206. As you grow up, many smaller bones fuse together to become stronger.', vi: 'Em bé mới sinh có khoảng 300 chiếc xương, còn người lớn chỉ có 206. Khi lớn lên, nhiều xương nhỏ liền lại với nhau cho chắc khỏe hơn.', vocab: ['adults: người lớn', 'fuse together: liền lại'] },
-      { id: 'f20', cat: 'Cơ thể người', emoji: '👀', title: 'Bạn chớp mắt hơn 15.000 lần mỗi ngày', en: 'Blinking keeps your eyes clean and moist like tiny windshield wipers. You blink about 15 to 20 times every minute!', vi: 'Chớp mắt giúp làm sạch và giữ ẩm cho mắt như cần gạt nước mini. Mỗi phút bạn chớp mắt từ 15 đến 20 lần!', vocab: ['moist: ẩm ướt', 'blink: chớp mắt'] },
-      { id: 'f21', cat: 'Đời sống', emoji: '🖊️', title: 'Chiếc bút bi được làm ra như thế nào?', en: 'Inside the tiny tip of a ballpoint pen sits a microscopic metal ball. As you write, the ball rolls smoothly and pulls ink onto the paper without leaking!', vi: 'Ở đầu ngòi bút bi có một viên bi kim loại siêu nhỏ. Khi bạn viết, viên bi lăn tròn kéo mực xuống giấy đều tăm tắp mà không bị chảy lem!', vocab: ['microscopic: siêu nhỏ', 'leak: rò rỉ'] },
-      { id: 'f22', cat: 'Đời sống', emoji: '🍯', title: 'Mật ong nguyên chất không bao giờ bị hỏng', en: 'Scientists found 3,000-year-old honey in ancient Egyptian tombs and it was still safe to eat! Honey has very little water, so bacteria cannot grow in it.', vi: 'Các nhà khoa học tìm thấy mật ong 3.000 năm tuổi trong lăng mộ Ai Cập cổ đại mà vẫn ăn được! Mật ong rất ít nước nên vi khuẩn không sống nổi.', vocab: ['ancient: cổ đại', 'bacteria: vi khuẩn'] },
-      { id: 'f23', cat: 'Đời sống', emoji: '🍋', title: 'Nước chanh có thể làm mực tàng hình bí mật', en: 'If you write a secret message with lemon juice, it turns invisible when dry. Gently warming the paper makes the acid turn brown and reveal the message!', vi: 'Viết thư bí mật bằng nước chanh sẽ tàng hình khi khô. Khi hơ ấm nhẹ tờ giấy, axit chanh chuyển màu nâu và làm hiện rõ dòng chữ!', vocab: ['invisible: tàng hình', 'reveal: tiết lộ'] },
-      { id: 'f24', cat: 'Đời sống', emoji: '🍫', title: 'Sô-cô-la từng được dùng làm tiền tệ', en: 'Long ago, the ancient Maya and Aztec people loved cacao beans so much that they used them like money to buy food and clothes!', vi: 'Ngày xưa, người Maya và Aztec quý hạt ca-cao đến mức dùng chúng làm tiền để mua thức ăn và quần áo!', vocab: ['cacao beans: hạt ca-cao', 'money: tiền tệ'] },
-      { id: 'f25', cat: 'Đời sống', emoji: '✈️', title: 'Vì sao cửa sổ máy bay luôn có hình tròn?', en: 'Square windows have sharp corners where air pressure builds up dangerously. Rounded windows spread the pressure evenly and keep flights super safe!', vi: 'Cửa sổ vuông có góc nhọn dễ bị tích tụ áp suất không khí. Cửa sổ bo tròn giúp phân tán áp suất đều và giữ chuyến bay cực kỳ an toàn!', vocab: ['pressure: áp suất', 'evenly: đồng đều'] },
-      { id: 'f26', cat: 'Đời sống', emoji: '🧻', title: 'Giấy được phát minh cách đây hơn 2.000 năm', en: 'Paper was invented in China around 105 AD using tree bark, old rags, and fishing nets. Before paper, people wrote on bamboo strips and animal skins!', vi: 'Giấy được phát minh tại Trung Quốc hơn 2.000 năm trước từ vỏ cây và vải cũ. Trước đó, con người phải viết lên thẻ tre hoặc da thú!', vocab: ['invented: phát minh', 'bamboo strips: thẻ tre'] },
-      { id: 'f27', cat: 'Công nghệ & AI', emoji: '🤖', title: 'AI học giỏi bằng cách đọc hàng tỷ trang sách', en: 'Artificial Intelligence learns patterns from billions of texts and pictures—just like how you practice solving math and reading books every day!', vi: 'Trí tuệ nhân tạo (AI) học quy luật từ hàng tỷ trang chữ và hình ảnh—giống hệt cách bạn luyện giải toán và đọc sách mỗi ngày vậy!', vocab: ['patterns: quy luật', 'practice: luyện tập'] },
-      { id: 'f28', cat: 'Công nghệ & AI', emoji: '🛰️', title: 'Laptop của bạn mạnh hơn máy tính đưa người lên Mặt Trăng', en: 'The smartphone or laptop you use today is millions of times faster than the giant computer NASA used to land Apollo 11 on the Moon in 1969!', vi: 'Chiếc điện thoại hay laptop bạn đang dùng mạnh hơn hàng triệu lần chiếc máy tính khổng lồ đưa tàu Apollo 11 lên Mặt Trăng năm 1969!', vocab: ['giant: khổng lồ', 'land: hạ cánh'] },
-      { id: 'f29', cat: 'Công nghệ & AI', emoji: '🔐', title: 'Mật khẩu mạnh giúp bảo vệ căn cứ Đặc Vụ', en: 'A short password like "123456" can be cracked in less than one second, while a 12-character password with symbols takes computers centuries to guess!', vi: 'Mật khẩu ngắn như "123456" bị phá trong chưa đầy 1 giây, nhưng mật khẩu 12 ký tự có chữ hoa, số và ký hiệu phải mất hàng thế kỷ mới đoán được!', vocab: ['cracked: bị phá', 'centuries: hàng thế kỷ'] },
-      { id: 'f30', cat: 'Công nghệ & AI', emoji: '🌐', title: 'Hầu hết cáp Internet đi dưới đáy đại dương!', en: 'Over 95% of international internet data travels through giant fiber-optic cables lying deep on the ocean floor, not through satellites!', vi: 'Hơn 95% dữ liệu Internet quốc tế truyền qua các sợi cáp quang khổng lồ nằm sâu dưới đáy đại dương, chứ không phải qua vệ tinh!', vocab: ['ocean floor: đáy đại dương', 'cable: dây cáp'] },
-      { id: 'f31', cat: 'Kỹ xảo điện ảnh', emoji: '🎬', title: 'Bí mật kỹ xảo cháy nổ trong phim hành động', en: 'Action movies use Green Screens, CGI computers, and tiny harmless air pops to create epic explosions safely without hurting any actors!', vi: 'Phim hành động dùng phông xanh, kỹ xảo máy tính CGI và các ống khí nén an toàn để tạo cảnh cháy nổ hoành tráng mà không làm đau diễn viên!', vocab: ['harmless: vô hại', 'explosion: vụ nổ'] },
-      { id: 'f32', cat: 'Kỹ xảo điện ảnh', emoji: '🎞️', title: 'Anime cần tới 24 bức vẽ cho mỗi 1 giây phim!', en: 'To make Anime characters move smoothly, artists draw up to 24 slightly different pictures for just ONE second of animation!', vi: 'Để nhân vật Anime chuyển động mượt mà, các họa sĩ phải vẽ tới 24 bức tranh hơi khác nhau cho chỉ MỘT giây phim!', vocab: ['smoothly: mượt mà', 'animation: hoạt hình'] },
-      { id: 'f33', cat: 'Kỹ xảo điện ảnh', emoji: '🔊', title: 'Tiếng bước chân & đấm trong phim làm từ rau củ!', en: 'Sound artists (Foley artists) crunch celery stalks to make breaking sounds and slap cabbages to create cool action movie sound effects!', vi: 'Nghệ sĩ âm thanh phim thường bẻ cần tây, vỗ bắp cải hoặc giẫm lên sỏi để tạo ra tiếng hiệu ứng cực chân thật cho phim hành động!', vocab: ['crunch: làm gãy rốp', 'sound effects: hiệu ứng âm thanh'] },
-      { id: 'f34', cat: 'Kỹ xảo điện ảnh', emoji: '🧊', title: 'Kính vỡ trong phim hành động làm bằng... đường!', en: 'When heroes jump through a glass window in movies, it is actually "sugar glass" made from melted sugar so nobody gets cut!', vi: 'Khi nhân vật anh hùng nhảy xuyên qua cửa kính trong phim, đó thực chất là "kính đường" nấu từ đường nóng chảy nên không ai bị đứt tay!', vocab: ['melted: nóng chảy', 'sugar glass: kính làm từ đường'] },
-      { id: 'f35', cat: 'Thiên nhiên', emoji: '🐬', title: 'Cá heo gọi nhau bằng "tên riêng"', en: 'Dolphins create a unique whistle sound that acts just like a personal name! They whistle to call their family and best friends underwater.', vi: 'Cá heo tạo ra tiếng huýt sáo riêng biệt giống hệt tên gọi của từng con! Chúng huýt sáo để gọi người thân và bạn thân dưới nước.', vocab: ['unique: độc nhất', 'whistle: huýt sáo'] },
-      { id: 'f36', cat: 'Vũ trụ', emoji: '⭐', title: 'Có nhiều ngôi sao hơn cả hạt cát trên Trái Đất', en: 'Scientists estimate there are more stars in the observable universe than all the grains of sand on every beach on Earth combined!', vi: 'Các nhà khoa học ước tính số ngôi sao trong vũ trụ còn nhiều hơn tổng số hạt cát trên tất cả các bãi biển Trái Đất cộng lại!', vocab: ['estimate: ước tính', 'grains of sand: hạt cát'] },
-      { id: 'f37', cat: 'Cơ thể người', emoji: '👃', title: 'Mũi người phân biệt được hơn 1 nghìn tỷ mùi hương', en: 'Your nose is an amazing super-sensor! Scientists discovered that humans can tell apart more than one trillion different scents.', vi: 'Chiếc mũi của bạn là siêu cảm biến tuyệt vời! Con người có thể phân biệt được hơn một nghìn tỷ mùi hương khác nhau.', vocab: ['discover: khám phá', 'scents: mùi hương'] },
-      { id: 'f38', cat: 'Đời sống', emoji: '🧂', title: 'Tại sao nước biển lại mặn?', en: 'Rainwater slowly dissolves tiny amounts of salt from rocks on land and rivers carry it into the ocean over millions of years.', vi: 'Nước mưa hòa tan một lượng nhỏ muối khoáng từ đá trên đất liền, rồi sông ngòi mang chúng đổ ra biển suốt hàng triệu năm.', vocab: ['dissolve: hòa tan', 'minerals: khoáng chất'] },
-      { id: 'f39', cat: 'Công nghệ & AI', emoji: '🐞', title: 'Tại sao lỗi máy tính gọi là "Bug" (con bọ)?', en: 'In 1947, engineers found a real moth stuck inside a giant early computer causing an error. Since then, computer errors have been called "bugs"!', vi: 'Năm 1947, các kỹ sư phát hiện một con bướm đêm thật mắc kẹt trong chiếc máy tính khổng lồ gây lỗi. Từ đó lỗi máy tính được gọi là "bug"!', vocab: ['moth: bướm đêm', 'stuck: mắc kẹt'] },
-      { id: 'f40', cat: 'Kỹ xảo điện ảnh', emoji: '🎥', title: 'Bộ phim hoạt hình đầu tiên vẽ hoàn toàn bằng tay', en: 'Before computers existed, classic animated movies took thousands of artists years to paint every single frame on clear plastic sheets!', vi: 'Trước khi có máy tính, các bộ phim hoạt hình kinh điển cần hàng ngàn họa sĩ mất nhiều năm vẽ tay từng khung hình lên tấm nhựa trong suốt!', vocab: ['classic: kinh điển', 'frame: khung hình'] },
+      { id: 'f1', cat: 'Thiên nhiên', emoji: '🌡️', title: 'Tại sao mùa đông đôi khi nóng như mùa hè? (El Niño)', en: 'El Niño makes ocean water warm. It brings warm winter days!', vi: 'El Niño làm nước biển ấm lên, khiến mùa đông đôi lúc ấm áp như mùa hè!', vocab: ['ocean: đại dương', 'warm: ấm áp'] },
+      { id: 'f2', cat: 'Thiên nhiên', emoji: '⚡', title: 'Sấm và sét cái nào xảy ra trước?', en: 'Lightning and thunder happen together. Light is faster than sound!', vi: 'Sấm và sét xảy ra cùng một lúc! Ta thấy chớp trước vì ánh sáng đi nhanh hơn âm thanh rất nhiều.', vocab: ['faster: nhanh hơn', 'sound: âm thanh'] },
+      { id: 'f3', cat: 'Thiên nhiên', emoji: '🌈', title: 'Cầu vồng thực ra có hình tròn!', en: 'From an airplane, a rainbow looks like a full circle!', vi: 'Đứng dưới đất ta thấy cầu vồng hình vòng cung, nhưng nhìn từ máy bay, cầu vồng thực sự là một vòng tròn hoàn chỉnh!', vocab: ['airplane: máy bay', 'circle: hình tròn'] },
+      { id: 'f4', cat: 'Động vật kỳ thú', emoji: '🐝', title: 'Ong mật nhảy múa để chỉ đường tìm hoa', en: 'Honeybees dance in a figure eight to show where sweet flowers are!', vi: 'Ong mật nhảy điệu lắc mông hình số 8 để chỉ cho bạn bè đúng hướng bay tới vườn hoa ngọt.', vocab: ['dance: nhảy múa', 'sweet: ngọt ngào'] },
+      { id: 'f5', cat: 'Động vật kỳ thú', emoji: '🐙', title: 'Bạch tuộc có tới 3 trái tim và máu màu xanh', en: 'An octopus has three hearts and blue blood!', vi: 'Bạch tuộc có tới 3 trái tim và máu màu xanh dương cực kỳ đặc biệt!', vocab: ['three hearts: 3 trái tim', 'blue blood: máu xanh'] },
+      { id: 'f6', cat: 'Thiên nhiên', emoji: '☁️', title: 'Một đám mây trắng nặng bằng 100 con voi', en: 'A big white cloud can weigh as much as 100 elephants!', vi: 'Một đám mây trắng bồng bềnh có thể nặng tới 500 tấn—bằng 100 con voi, nhưng nhờ giọt nước siêu nhỏ nên nó vẫn bay lơ lửng!', vocab: ['cloud: đám mây', 'elephant: con voi'] },
+      { id: 'f7', cat: 'Thiên nhiên', emoji: '🌳', title: 'Cây cối nói chuyện với nhau dưới lòng đất', en: 'Forest trees share water and talk underground through tiny roots!', vi: 'Cây trong rừng kết nối với nhau dưới lòng đất qua mạng lưới rễ và nấm để chia sẻ nước và báo động sâu bọ!', vocab: ['forest: khu rừng', 'underground: dưới lòng đất'] },
+      { id: 'f8', cat: 'Vũ trụ', emoji: '🚀', title: 'Một ngày trên Sao Kim dài hơn một năm của nó', en: 'One day on Venus is longer than one year on Venus!', vi: 'Sao Kim tự quay chậm đến mức một ngày trên Sao Kim còn dài hơn cả một năm nó quay quanh Mặt Trời!', vocab: ['Venus: Sao Kim', 'longer: dài hơn'] },
+      { id: 'f9', cat: 'Vũ trụ', emoji: '🌙', title: 'Dấu chân trên Mặt Trăng tồn tại hàng triệu năm', en: 'There is no wind on the Moon, so footprints stay forever!', vi: 'Trên Mặt Trăng không có gió hay mưa, nên dấu chân của các phi hành gia sẽ giữ nguyên vẹn hàng triệu năm!', vocab: ['Moon: Mặt Trăng', 'wind: gió'] },
+      { id: 'f10', cat: 'Vũ trụ', emoji: '🪐', title: 'Sao Thổ nhẹ đến mức có thể nổi trên nước', en: 'Saturn is made of light gas, so it can float on water!', vi: 'Sao Thổ cấu tạo từ khí nhẹ nên nếu có một chiếc bồn tắm khổng lồ, Sao Thổ sẽ nổi lềnh bềnh trên mặt nước!', vocab: ['Saturn: Sao Thổ', 'float: nổi'] },
+      { id: 'f11', cat: 'Vũ trụ', emoji: '☀️', title: 'Ánh sáng Mặt Trời mất 8 phút để tới Trái Đất', en: 'Sunlight takes 8 minutes to travel from the Sun to Earth!', vi: 'Ánh sáng bay siêu nhanh nhưng vẫn mất khoảng 8 phút 20 giây mới từ Mặt Trời tới được Trái Đất.', vocab: ['sunlight: ánh nắng', 'Earth: Trái Đất'] },
+      { id: 'f12', cat: 'Vũ trụ', emoji: '🌌', title: 'Trong vũ trụ hoàn toàn im lặng', en: 'Outer space is silent because there is no air to carry sound!', vi: 'Ngoài vũ trụ im lặng tuyệt đối vì không có không khí để truyền âm thanh!', vocab: ['space: vũ trụ', 'silent: im lặng'] },
+      { id: 'f13', cat: 'Vũ trụ', emoji: '🔴', title: 'Vì sao Sao Hỏa có màu đỏ?', en: 'Mars looks red because its ground is full of red iron dust!', vi: 'Sao Hỏa được gọi là Hành tinh Đỏ vì bề mặt phủ đầy bụi oxit sắt màu đỏ cam giống lớp gỉ sắt!', vocab: ['Mars: Sao Hỏa', 'dust: bụi'] },
+      { id: 'f14', cat: 'Vũ trụ', emoji: '☄️', title: 'Sao băng thực chất là hạt bụi vũ trụ', en: 'A shooting star is a tiny piece of space dust burning in the sky!', vi: 'Sao băng không phải ngôi sao thật mà là hạt bụi vũ trụ nhỏ xíu bốc cháy rực rỡ khi bay vào bầu trời Trái Đất!', vocab: ['shooting star: sao băng', 'sky: bầu trời'] },
+      { id: 'f15', cat: 'Cơ thể người', emoji: '😢', title: 'Tại sao con người lại khóc khi buồn hoặc vui?', en: 'Crying helps your brain calm down and feel much better!', vi: 'Nước mắt cảm xúc giúp đẩy căng thẳng ra ngoài, là cách tự nhiên giúp bộ não dịu lại và nhẹ lòng hơn!', vocab: ['brain: bộ não', 'feel better: thấy khỏe hơn'] },
+      { id: 'f16', cat: 'Cơ thể người', emoji: '🧠', title: 'Bộ não tạo ra đủ điện để thắp sáng bóng đèn nhỏ', en: 'Your awake brain makes enough electricity to light a small bulb!', vi: 'Khi tỉnh táo, bộ não của bạn tạo ra đủ điện năng để thắp sáng một bóng đèn LED nhỏ xíu!', vocab: ['awake: tỉnh táo', 'light: thắp sáng'] },
+      { id: 'f17', cat: 'Cơ thể người', emoji: '💓', title: 'Trái tim đập khoảng 100.000 lần mỗi ngày', en: 'Your heart beats about 100,000 times every single day!', vi: 'Trái tim là cơ bắp siêu bền bỉ, đập khoảng 100.000 lần mỗi ngày mà không bao giờ nghỉ!', vocab: ['heart: trái tim', 'every day: mỗi ngày'] },
+      { id: 'f18', cat: 'Cơ thể người', emoji: '🥱', title: 'Tại sao thấy người khác ngáp mình cũng ngáp theo?', en: 'Yawning together shows that you care about people around you!', vi: 'Ngáp lây xảy ra nhờ "tế bào thần kinh gương", chứng tỏ bạn rất biết quan tâm và đồng cảm với người khác!', vocab: ['yawn: ngáp', 'care: quan tâm'] },
+      { id: 'f19', cat: 'Cơ thể người', emoji: '🦴', title: 'Em bé có nhiều xương hơn người lớn!', en: 'Babies have 300 bones, while adults only have 206 bones!', vi: 'Em bé mới sinh có khoảng 300 chiếc xương, khi lớn lên nhiều xương nhỏ liền lại thành 206 chiếc cho chắc khỏe hơn!', vocab: ['baby: em bé', 'bones: xương'] },
+      { id: 'f20', cat: 'Cơ thể người', emoji: '👀', title: 'Bạn chớp mắt hơn 15.000 lần mỗi ngày', en: 'Blinking keeps your eyes clean and fresh all day long!', vi: 'Mỗi phút bạn chớp mắt 15–20 lần để rửa sạch và giữ ẩm cho đôi mắt giống như cần gạt nước mini!', vocab: ['eyes: đôi mắt', 'clean: sạch sẽ'] },
+      { id: 'f21', cat: 'Đời sống', emoji: '🖊️', title: 'Chiếc bút bi được làm ra như thế nào?', en: 'A tiny metal ball inside the pen tip rolls ink onto paper!', vi: 'Ở đầu ngòi bút bi có một viên bi kim loại siêu nhỏ lăn tròn, kéo mực xuống giấy đều tăm tắp mà không bị lem!', vocab: ['metal ball: viên bi kim loại', 'paper: giấy'] },
+      { id: 'f22', cat: 'Đời sống', emoji: '🍯', title: 'Mật ong nguyên chất không bao giờ bị hỏng', en: 'Pure honey never spoils! Even 3,000-year-old honey is safe to eat!', vi: 'Mật ong nguyên chất hầu như không có nước nên vi khuẩn không sống nổi—mật ong 3.000 năm tuổi trong kim tự tháp vẫn ăn được!', vocab: ['honey: mật ong', 'safe: an toàn'] },
+      { id: 'f23', cat: 'Đời sống', emoji: '🍋', title: 'Nước chanh có thể làm mực tàng hình bí mật', en: 'Lemon juice makes secret ink that appears when you warm the paper!', vi: 'Viết thư bí mật bằng nước chanh sẽ tàng hình khi khô, chỉ cần hơ ấm nhẹ tờ giấy là dòng chữ bí mật hiện ra!', vocab: ['lemon juice: nước chanh', 'secret: bí mật'] },
+      { id: 'f24', cat: 'Đời sống', emoji: '🍫', title: 'Sô-cô-la từng được dùng làm tiền tệ', en: 'Ancient people used cacao beans like money to buy food!', vi: 'Ngày xưa người Maya quý hạt ca-cao đến mức dùng chúng làm tiền để mua thức ăn và quần áo!', vocab: ['cacao: ca-cao', 'money: tiền'] },
+      { id: 'f25', cat: 'Đời sống', emoji: '✈️', title: 'Vì sao cửa sổ máy bay luôn có hình tròn?', en: 'Round airplane windows keep flights super safe in high skies!', vi: 'Cửa sổ bo tròn giúp phân tán áp suất không khí đồng đều, giữ cho chuyến bay ở độ cao lớn luôn an toàn!', vocab: ['round: hình tròn', 'window: cửa sổ'] },
+      { id: 'f26', cat: 'Đời sống', emoji: '🧻', title: 'Giấy được phát minh cách đây hơn 2.000 năm', en: 'Paper was invented over 2,000 years ago from tree bark and cloth!', vi: 'Trước khi giấy ra đời cách đây hơn 2.000 năm, người xưa phải viết chữ lên thẻ tre hoặc da thú!', vocab: ['tree bark: vỏ cây', 'years ago: năm trước'] },
+      { id: 'f27', cat: 'Công nghệ & AI', emoji: '🤖', title: 'AI học giỏi bằng cách đọc hàng tỷ trang sách', en: 'AI learns from billions of books and pictures, just like studying!', vi: 'Trí tuệ nhân tạo (AI) học quy luật từ hàng tỷ trang chữ và hình ảnh—giống hệt cách bạn đọc sách mỗi ngày!', vocab: ['learn: học', 'pictures: hình ảnh'] },
+      { id: 'f28', cat: 'Công nghệ & AI', emoji: '🛰️', title: 'Điện thoại ngày nay mạnh hơn máy tính lên Mặt Trăng', en: 'Your phone is faster than the NASA computer that went to the Moon!', vi: 'Chiếc điện thoại hay máy tính bạn đang dùng mạnh hơn hàng triệu lần máy tính đưa tàu Apollo 11 lên Mặt Trăng năm 1969!', vocab: ['phone: điện thoại', 'computer: máy tính'] },
+      { id: 'f29', cat: 'Công nghệ & AI', emoji: '🔐', title: 'Mật khẩu mạnh giúp bảo vệ căn cứ Đặc Vụ', en: 'A long password with numbers and symbols keeps hackers out!', vi: 'Mật khẩu ngắn như "123456" bị đoán ra trong 1 giây, còn mật khẩu dài có chữ HOA, số và ký hiệu thì cực kỳ an toàn!', vocab: ['password: mật khẩu', 'number: con số'] },
+      { id: 'f30', cat: 'Công nghệ & AI', emoji: '🌐', title: 'Hầu hết cáp Internet đi dưới đáy đại dương!', en: 'Internet cables run deep under the ocean to connect the world!', vi: 'Hơn 95% dữ liệu Internet quốc tế truyền qua các sợi cáp quang khổng lồ nằm sâu dưới đáy biển chứ không phải vệ tinh!', vocab: ['cable: dây cáp', 'world: thế giới'] },
+      { id: 'f31', cat: 'Anime & Phim ảnh', emoji: '🎬', title: 'Bí mật kỹ xảo cháy nổ trong phim hành động', en: 'Action movies use Green Screens and computer magic for safe explosions!', vi: 'Phim hành động dùng phông xanh, kỹ xảo máy tính CGI và ống khí nén an toàn để tạo cảnh cháy nổ hoành tráng mà không làm đau diễn viên!', vocab: ['action movie: phim hành động', 'magic: phép màu/kỹ xảo'] },
+      { id: 'f32', cat: 'Anime & Phim ảnh', emoji: '🎞️', title: 'Anime cần tới 24 bức vẽ cho mỗi 1 giây phim!', en: 'Artists draw 24 pictures for just one second of smooth Anime!', vi: 'Để nhân vật Anime chuyển động mượt mà, các họa sĩ phải vẽ tới 24 bức tranh hơi khác nhau cho chỉ MỘT giây phim!', vocab: ['artist: họa sĩ', 'draw: vẽ'] },
+      { id: 'f33', cat: 'Anime & Phim ảnh', emoji: '🔊', title: 'Tiếng bước chân & đấm trong phim làm từ rau củ!', en: 'Movie sound makers crunch celery and cabbages for cool action sounds!', vi: 'Nghệ sĩ âm thanh phim thường bẻ cần tây, vỗ bắp cải hoặc giẫm lên sỏi để tạo ra tiếng hiệu ứng cực chân thật cho phim hành động!', vocab: ['cabbage: bắp cải', 'cool: ngầu/thú vị'] },
+      { id: 'f34', cat: 'Anime & Phim ảnh', emoji: '🧊', title: 'Kính vỡ trong phim hành động làm bằng... đường!', en: 'Breakable movie windows are made of sugar so heroes stay safe!', vi: 'Khi nhân vật anh hùng nhảy xuyên qua cửa kính trong phim, đó thực chất là "kính đường" nấu từ đường nóng chảy nên không ai bị đứt tay!', vocab: ['sugar: đường', 'hero: anh hùng'] },
+      { id: 'f35', cat: 'Động vật kỳ thú', emoji: '🐬', title: 'Cá heo gọi nhau bằng "tên riêng"', en: 'Dolphins whistle special names to call their best friends!', vi: 'Mỗi chú cá heo có một tiếng huýt sáo riêng biệt giống như tên gọi để gọi bố mẹ và bạn thân dưới biển!', vocab: ['dolphin: cá heo', 'best friend: bạn thân'] },
+      { id: 'f36', cat: 'Vũ trụ', emoji: '⭐', title: 'Có nhiều ngôi sao hơn cả hạt cát trên Trái Đất', en: 'There are more stars in space than grains of sand on Earth!', vi: 'Số ngôi sao trong vũ trụ còn nhiều hơn tổng số hạt cát trên tất cả các bãi biển của Trái Đất cộng lại!', vocab: ['star: ngôi sao', 'sand: cát'] },
+      { id: 'f37', cat: 'Cơ thể người', emoji: '👃', title: 'Mũi người phân biệt được hơn 1 nghìn tỷ mùi hương', en: 'Your nose can smell over one trillion different scents!', vi: 'Chiếc mũi của bạn là siêu cảm biến kỳ diệu, phân biệt được hơn một nghìn tỷ mùi hương khác nhau!', vocab: ['nose: chiếc mũi', 'smell: ngửi'] },
+      { id: 'f38', cat: 'Đời sống', emoji: '🧂', title: 'Tại sao nước biển lại mặn?', en: 'Rivers carry tiny bits of salt from rocks into the ocean!', vi: 'Nước mưa hòa tan một lượng nhỏ muối khoáng từ đá trên đất liền rồi sông suối mang đổ ra biển suốt hàng triệu năm!', vocab: ['river: dòng sông', 'salt: muối'] },
+      { id: 'f39', cat: 'Công nghệ & AI', emoji: '🐞', title: 'Tại sao lỗi máy tính gọi là "Bug" (con bọ)?', en: 'A real moth got stuck in an old computer in 1947, creating the word "bug"!', vi: 'Năm 1947, các kỹ sư tìm thấy một con bướm đêm thật mắc kẹt trong chiếc máy tính khổng lồ gây lỗi—từ đó lỗi máy tính gọi là "bug"!', vocab: ['moth: bướm đêm', 'old: cũ/xưa'] },
+      { id: 'f40', cat: 'Anime & Phim ảnh', emoji: '🎥', title: 'Bộ phim hoạt hình đầu tiên vẽ hoàn toàn bằng tay', en: 'Classic cartoons took thousands of artists years to paint by hand!', vi: 'Trước khi có máy tính, các bộ phim hoạt hình kinh điển cần hàng ngàn họa sĩ vẽ tay từng khung hình lên tấm nhựa trong suốt!', vocab: ['cartoon: hoạt hình', 'by hand: bằng tay'] },
+
+      // 30 NEW BITE-SIZED FUN FACTS (f41 - f70)
+      { id: 'f41', cat: 'Động vật kỳ thú', emoji: '🦦', title: 'Rái cá biển nắm tay nhau khi ngủ để khỏi trôi', en: 'Sea otters hold hands while sleeping so they do not float apart!', vi: 'Rái cá biển nắm chặt tay nhau khi ngủ trên mặt nước để sóng biển không đẩy chúng trôi xa nhau—siêu dễ thương!', vocab: ['sea otter: rái cá biển', 'hold hands: nắm tay'] },
+      { id: 'f42', cat: 'Động vật kỳ thú', emoji: '🐧', title: 'Chim cánh cụt tặng viên sỏi đẹp nhất cho bạn thân', en: 'Penguins search for the smoothest pebble to give as a gift!', vi: 'Chim cánh cụt dành hàng giờ tìm viên sỏi tròn mịn và đẹp nhất để tặng cho người bạn đời của mình!', vocab: ['penguin: chim cánh cụt', 'gift: món quà'] },
+      { id: 'f43', cat: 'Động vật kỳ thú', emoji: '🦒', title: 'Lưỡi của hươu cao cổ dài tới 50 cm và có màu tím', en: 'A giraffe has a long purple tongue to protect it from sunburn!', vi: 'Lưỡi hươu cao cổ dài gần nửa mét và có màu tím sẫm để không bị cháy nắng khi vươn lên ăn lá cây cao!', vocab: ['giraffe: hươu cao cổ', 'purple: màu tím'] },
+      { id: 'f44', cat: 'Động vật kỳ thú', emoji: '🐱', title: 'Mèo không thể nếm được vị ngọt!', en: 'Cats cannot taste sweet things like candy or ice cream!', vi: 'Lưỡi của loài mèo thiếu thụ thể vị ngọt nên chúng hoàn toàn không cảm nhận được vị ngọt của kẹo hay kem!', vocab: ['cat: con mèo', 'candy: kẹo'] },
+      { id: 'f45', cat: 'Động vật kỳ thú', emoji: '🦋', title: 'Bướm nếm thức ăn bằng... đôi chân của mình!', en: 'Butterflies taste sweet flowers using tiny sensors on their feet!', vi: 'Loài bướm có bộ phận nếm vị nằm ngay dưới bàn chân—chỉ cần đậu lên bông hoa là chúng biết ngay mật có ngọt không!', vocab: ['butterfly: con bướm', 'feet: bàn chân'] },
+      { id: 'f46', cat: 'Động vật kỳ thú', emoji: '🐨', title: 'Gấu túi Koala ngủ tới 20 tiếng mỗi ngày', en: 'Koalas sleep up to 20 hours a day to save energy!', vi: 'Lá bạch đàn rất ít năng lượng nên gấu túi Koala ngủ tới 18–20 tiếng mỗi ngày để tiết kiệm sức!', vocab: ['sleep: ngủ', 'hours: giờ'] },
+      { id: 'f47', cat: 'Động vật kỳ thú', emoji: '🦈', title: 'Cá mập đã tồn tại trên Trái Đất trước cả khủng long', en: 'Sharks lived in the oceans long before dinosaurs walked on Earth!', vi: 'Loài cá mập đã bơi lội dưới đại dương cách đây hơn 400 triệu năm—sớm hơn cả thời đại khủng long!', vocab: ['shark: cá mập', 'dinosaur: khủng long'] },
+      { id: 'f48', cat: 'Động vật kỳ thú', emoji: '🦉', title: 'Chim cú không thể đảo mắt nhưng xoay đầu gần 1 vòng', en: 'Owls cannot move their eyes, so they turn their heads way around!', vi: 'Mắt chim cú cố định thẳng về phía trước nên bù lại chúng có thể xoay cổ tới 270 độ để nhìn ra sau lưng!', vocab: ['owl: chim cú', 'head: cái đầu'] },
+      { id: 'f49', cat: 'Anime & Phim ảnh', emoji: '🐱‍👤', title: 'Tại sao nhân vật Anime thường có đôi mắt rất to?', en: 'Big Anime eyes help show feelings like joy, surprise, and courage!', vi: 'Các họa sĩ Nhật Bản vẽ mắt Anime to tròn long lanh để dễ thể hiện cảm xúc vui, buồn, ngạc nhiên hay dũng cảm của nhân vật!', vocab: ['joy: niềm vui', 'courage: lòng dũng cảm'] },
+      { id: 'f50', cat: 'Anime & Phim ảnh', emoji: '🍙', title: 'Cơm nắm Onigiri trong Anime gói rong biển để khỏi dính tay', en: 'Seaweed on rice balls keeps your hands clean while eating!', vi: 'Miếng rong biển đen bọc ngoài cơm nắm tam giác (Onigiri) trong Anime giúp cầm ăn ngon lành mà không bị dính cơm vào tay!', vocab: ['rice ball: cơm nắm', 'eat: ăn'] },
+      { id: 'f51', cat: 'Anime & Phim ảnh', emoji: '🍜', title: 'Húp mì xì xụp ở Nhật là cách khen đầu bếp nấu ngon!', en: 'Slurping ramen noodles in Japan means the food is super delicious!', vi: 'Ở Nhật Bản, khi ăn mì Ramen người ta thường húp tiếng lớn để làm nguội mì nhanh và khen đầu bếp nấu rất ngon!', vocab: ['noodles: mì sợi', 'delicious: ngon tuyệt'] },
+      { id: 'f52', cat: 'Anime & Phim ảnh', emoji: '🎨', title: 'Màu sắc tóc trong Anime gợi ý tính cách nhân vật', en: 'Bright hair colors in Anime often match a hero’s fun personality!', vi: 'Trong Anime, tóc hồng thường gắn với nhân vật đáng yêu, tóc vàng năng động, còn tóc xanh dương thường thông minh, điềm tĩnh!', vocab: ['pink: màu hồng', 'smart: thông minh'] },
+      { id: 'f53', cat: 'Anime & Phim ảnh', emoji: '🐉', title: 'Rồng phương Đông bay được mà không cần cánh!', en: 'Eastern dragons fly through the clouds using magical pearls!', vi: 'Khác với rồng phương Tây có cánh dơi to, rồng phương Đông uốn lượn bay trên mây bằng phép thuật và viên ngọc rồng!', vocab: ['dragon: con rồng', 'fly: bay'] },
+      { id: 'f54', cat: 'Thiên nhiên', emoji: '❄️', title: 'Không có hai bông tuyết nào giống hệt nhau!', en: 'Every single snowflake has its own unique 6-sided crystal shape!', vi: 'Mỗi bông tuyết rơi từ bầu trời đều có 6 cánh đối xứng với hoa văn riêng biệt, không bao giờ trùng lặp!', vocab: ['snowflake: bông tuyết', 'shape: hình dạng'] },
+      { id: 'f55', cat: 'Thiên nhiên', emoji: '🌻', title: 'Hoa hướng dương non luôn quay mặt theo Mặt Trời', en: 'Young sunflowers turn their faces to follow the Sun all day!', vi: 'Những bông hoa hướng dương non xoay mặt từ Đông sang Tây theo ánh Mặt Trời suốt cả ngày để đón nắng lớn nhanh!', vocab: ['sunflower: hoa hướng dương', 'follow: đi theo'] },
+      { id: 'f56', cat: 'Thiên nhiên', emoji: '🌋', title: 'Dung nham núi lửa nóng hơn cả bếp lò gấp 5 lần', en: 'Volcano lava is super hot glowing melted rock from deep inside Earth!', vi: 'Dung nham núi lửa là đá nóng chảy đỏ rực từ sâu trong lòng Trái Đất, nóng tới hơn 1.000 độ C!', vocab: ['volcano: núi lửa', 'hot: nóng'] },
+      { id: 'f57', cat: 'Thiên nhiên', emoji: '🌵', title: 'Cây xương rồng trữ nước bên trong thân để sống ở sa mạc', en: 'Cactus plants store water inside their thick stems in the desert!', vi: 'Xương rồng biến lá thành gai nhọn để tránh mất nước và phình to thân cây thành bình chứa nước khổng lồ giữa sa mạc!', vocab: ['desert: sa mạc', 'water: nước'] },
+      { id: 'f58', cat: 'Vũ trụ', emoji: '🌟', title: 'Mặt Trời to đến mức chứa vừa 1 triệu Trái Đất!', en: 'The Sun is so huge that one million Earths could fit inside it!', vi: 'Mặt Trời khổng lồ đến mức có thể nhét vừa hơn 1 triệu hành tinh Trái Đất vào bên trong nó!', vocab: ['Sun: Mặt Trời', 'huge: khổng lồ'] },
+      { id: 'f59', cat: 'Vũ trụ', emoji: '💎', title: 'Trên Sao Hải Vương có thể có mưa... kim cương!', en: 'Deep inside Neptune, extreme pressure may turn gas into diamonds!', vi: 'Các nhà khoa học dự đoán sâu bên trong Sao Hải Vương và Sao Thiên Vương có áp suất lớn đến mức tạo ra mưa kim cương lấp lánh!', vocab: ['diamond: kim cương', 'rain: mưa'] },
+      { id: 'f60', cat: 'Vũ trụ', emoji: '🛸', title: 'Trạm Vũ trụ Quốc tế bay vòng quanh Trái Đất mỗi 90 phút', en: 'Astronauts on the space station see 16 sunrises every single day!', vi: 'Trạm Vũ trụ ISS bay nhanh 28.000 km/giờ nên các phi hành gia ngắm tới 16 lần bình minh mỗi ngày!', vocab: ['sunrise: bình minh', 'fast: nhanh'] },
+      { id: 'f61', cat: 'Cơ thể người', emoji: '👆', title: 'Dấu vân tay của mỗi người là duy nhất trên thế giới', en: 'Nobody else in the whole world has your exact fingerprints!', vi: 'Ngay cả hai anh chị em sinh đôi giống hệt nhau cũng có dấu vân tay hoàn toàn khác nhau!', vocab: ['fingerprint: dấu vân tay', 'different: khác nhau'] },
+      { id: 'f62', cat: 'Cơ thể người', emoji: '😄', title: 'Cười sảng khoái giúp cơ thể khỏe mạnh hơn', en: 'Laughing relaxes your body and makes your heart happy!', vi: 'Tiếng cười giúp giảm căng thẳng, tăng sức đề kháng và khiến bộ não tiết ra hormone hạnh phúc!', vocab: ['laugh: cười', 'happy: vui vẻ'] },
+      { id: 'f63', cat: 'Cơ thể người', emoji: '💪', title: 'Cơ khỏe nhất tính theo kích thước chính là cơ hàm!', en: 'Your jaw muscle is super strong so you can chew crunchy food!', vi: 'Cơ hàm của con người có lực cắn cực khỏe để giúp ta nhai giòn các loại hạt, táo và đồ ăn ngon!', vocab: ['strong: khỏe mạnh', 'food: thức ăn'] },
+      { id: 'f64', cat: 'Đời sống', emoji: '🍦', title: 'Ốc quế kem ra đời tình cờ tại một hội chợ năm 1904', en: 'Ice cream cones were invented when an ice cream shop ran out of bowls!', vi: 'Năm 1904, một hàng kem hết sạch bát đựng nên đã cuộn bánh quế nóng bên cạnh thành hình phễu—thế là kem ốc quế ra đời!', vocab: ['ice cream: kem', 'bowl: cái bát'] },
+      { id: 'f65', cat: 'Đời sống', emoji: '🧱', title: '6 viên gạch LEGO 2×4 có thể lắp thành hơn 915 triệu kiểu!', en: 'Just six LEGO bricks can be combined in over 915 million ways!', vi: 'Chỉ với 6 viên gạch LEGO 8 nút giống nhau, bạn có thể lắp ghép thành hơn 915 triệu hình dáng khác nhau!', vocab: ['brick: viên gạch', 'six: sáu'] },
+      { id: 'f66', cat: 'Đời sống', emoji: '🍿', title: 'Hạt ngô nổ thành bỏng ngô vì giọt nước bên trong sôi lên', en: 'Popcorn pops when a tiny drop of water inside turns into steam!', vi: 'Bên trong mỗi hạt ngô nổ có một giọt nước nhỏ; khi nóng lên nước hóa hơi phình to làm vỏ ngô nổ "bốp" thành bông tuyết trắng!', vocab: ['popcorn: bỏng ngô', 'steam: hơi nước'] },
+      { id: 'f67', cat: 'Đời sống', emoji: '🚲', title: 'Xe đạp đầu tiên không hề có bàn đạp!', en: 'The very first bicycle had no pedals—riders pushed with their feet!', vi: 'Chiếc xe đạp đầu tiên năm 1817 không có bàn đạp hay xích, người đi phải dùng hai chân đẩy xuống đất để xe lăn bánh!', vocab: ['bicycle: xe đạp', 'push: đẩy'] },
+      { id: 'f68', cat: 'Công nghệ & AI', emoji: '🎮', title: 'Trò chơi điện tử đầu tiên được tạo ra trên máy hiện sóng', en: 'One of the earliest video games was a simple tennis game in 1958!', vi: 'Một trong những trò chơi điện tử đầu tiên năm 1958 chỉ có một chấm sáng nảy qua lại như đánh bóng bàn trên màn hình tròn nhỏ!', vocab: ['game: trò chơi', 'tennis: quần vợt'] },
+      { id: 'f69', cat: 'Công nghệ & AI', emoji: '📷', title: 'Chiếc máy ảnh kỹ thuật số đầu tiên nặng gần 4 kg!', en: 'The first digital camera in 1975 was as heavy as a bowling ball!', vi: 'Chiếc máy ảnh kỹ thuật số đầu tiên năm 1975 nặng gần 4 kg và mất tới 23 giây chỉ để lưu một tấm ảnh đen trắng!', vocab: ['camera: máy ảnh', 'heavy: nặng'] },
+      { id: 'f70', cat: 'Công nghệ & AI', emoji: '🖱️', title: 'Con chuột máy tính đầu tiên làm bằng... gỗ!', en: 'The very first computer mouse was a small wooden box with two wheels!', vi: 'Con chuột máy tính đầu tiên năm 1964 được làm từ một hộp gỗ nhỏ có dây nối phía sau trông giống đuôi chuột nên có tên là Mouse!', vocab: ['mouse: con chuột', 'wooden: bằng gỗ'] },
     ];
 
     const SPEAKING_PROMPTS = [
-      { id: 'sp1', title: '1. Introduce Myself & Hobbies', en: 'Hello everyone! I am a fourth grade student. In my free time, I love drawing anime characters and making cute handmade crafts.', vi: 'Xin chào mọi người! Mình là học sinh lớp 4. Lúc rảnh rỗi, mình thích vẽ nhân vật anime và làm đồ thủ công dễ thương.' },
-      { id: 'sp2', title: '2. Explaining El Niño Weather', en: 'Sometimes winter feels as warm as summer because of El Nino. Warm ocean water changes the wind and brings unusual weather to our city.', vi: 'Đôi khi mùa đông ấm như mùa hè vì hiện tượng El Niño. Nước biển ấm làm thay đổi gió và mang thời tiết bất thường tới thành phố.' },
-      { id: 'sp3', title: '3. My Favorite Action Movie', en: 'I really enjoy watching exciting action movies with my dad. The heroes are very brave, clever, and always work together as a team.', vi: 'Mình rất thích xem phim hành động hấp dẫn cùng bố. Các nhân vật anh hùng rất dũng cảm, thông minh và luôn phối hợp đồng đội.' },
-      { id: 'sp4', title: '4. My Busy School Day', en: 'Every morning, I wake up early and get ready for school. My favorite subjects are English, Math, and Science because they help me explore the world.', vi: 'Mỗi sáng, mình dậy sớm chuẩn bị đi học. Môn học yêu thích của mình là Tiếng Anh, Toán và Khoa học vì chúng giúp mình khám phá thế giới.' },
-      { id: 'sp5', title: '5. Protecting Our Earth', en: 'We should protect our beautiful planet by saving water and planting more trees. Small actions every day can make a big difference.', vi: 'Chúng ta nên bảo vệ hành tinh xinh đẹp bằng cách tiết kiệm nước và trồng thêm cây. Hành động nhỏ mỗi ngày tạo nên sự khác biệt lớn.' },
-      { id: 'sp6', title: '6. Using AI Smartly', en: 'Artificial Intelligence is a helpful study buddy. I like asking smart questions to learn new facts, and I always check the answers carefully.', vi: 'Trí tuệ nhân tạo là người bạn học tập hữu ích. Mình thích đặt câu hỏi thông minh để học điều mới và luôn kiểm tra kỹ câu trả lời.' },
-      { id: 'sp7', title: '7. Staying Safe Online', en: 'To stay safe on the internet, I never share my address or password with strangers. If I see a strange link, I always ask my parents first.', vi: 'Để an toàn trên mạng, mình không bao giờ chia sẻ địa chỉ hay mật khẩu cho người lạ. Thấy link lạ mình luôn hỏi bố mẹ trước.' },
-      { id: 'sp8', title: '8. Weekend Family Time', en: 'On weekends, I love going out to eat delicious food with my family. Spending time together makes me feel very happy and relaxed.', vi: 'Cuối tuần, mình thích đi ăn món ngon cùng gia đình. Thời gian ở bên nhau khiến mình cảm thấy rất vui và thư giãn.' },
-      { id: 'sp9', title: '9. My Dream Middle School', en: 'I am studying hard every day to enter my dream middle school. I practice English speaking, creative writing, and fast math puzzles.', vi: 'Mình đang học chăm chỉ mỗi ngày để vào ngôi trường cấp 2 mơ ước. Mình luyện nói Tiếng Anh, viết văn hay và giải toán nhanh.' },
-      { id: 'sp10', title: '10. Why I Love Drawing', en: 'Drawing helps me relax after school. I use a grid to sketch anime eyes and then color them with bright pink and blue markers.', vi: 'Vẽ giúp mình thư giãn sau giờ học. Mình dùng lưới để phác họa mắt anime rồi tô màu bằng bút dạ hồng và xanh thật tươi.' },
-      { id: 'sp11', title: '11. Amazing Space Exploration', en: 'Space is full of mysteries. Astronauts fly in rockets to study the Moon and Mars. Maybe one day humans will visit another planet.', vi: 'Vũ trụ đầy bí ẩn. Phi hành gia bay bằng tên lửa để nghiên cứu Mặt Trăng và Sao Hỏa. Biết đâu một ngày con người sẽ tới hành tinh khác.' },
-      { id: 'sp12', title: '12. Healthy Daily Habits', en: 'To stay strong and smart, I drink plenty of water, eat fresh vegetables, and go to bed early before ten o clock.', vi: 'Để khỏe mạnh và thông minh, mình uống nhiều nước, ăn rau tươi và đi ngủ sớm trước 10 giờ.' },
-      { id: 'sp13', title: '13. My Cute Handmade Gift', en: 'Last Sunday, I made a colorful origami bookmark for my best friend. She was super surprised and loved it very much.', vi: 'Chủ nhật tuần trước, mình làm một chiếc kẹp sách origami nhiều màu tặng bạn thân. Bạn ấy rất bất ngờ và cực kỳ thích.' },
-      { id: 'sp14', title: '14. Four Seasons of the Year', en: 'Spring has blooming flowers, summer is sunny and hot, autumn brings cool breezes, and winter is chilly. My favorite season is autumn.', vi: 'Mùa xuân có hoa nở, mùa hè nắng nóng, mùa thu có gió mát, còn mùa đông se lạnh. Mùa yêu thích của mình là mùa thu.' },
-      { id: 'sp15', title: '15. Never Give Up!', en: 'When a math problem or English word is difficult, I take a deep breath and try again. Practice makes progress every single day!', vi: 'Khi bài toán hay từ Tiếng Anh khó, mình hít thở sâu và thử lại. Luyện tập giúp mình tiến bộ hơn mỗi ngày!' },
+      { id: 'sp1', title: '1. Say Hello! (Chào hỏi)', en: 'Hello! I am in grade four. I love drawing and reading fun facts!', vi: 'Xin chào! Mình học lớp 4. Mình thích vẽ tranh và đọc những bí mật thú vị!' },
+      { id: 'sp2', title: '2. Cute Pets (Thú cưng đáng yêu)', en: 'I like cute cats and playful dogs. They are my best friends!', vi: 'Mình thích những chú mèo đáng yêu và chó con tinh nghịch. Chúng là bạn thân của mình!' },
+      { id: 'sp3', title: '3. Action Movies (Phim hành động)', en: 'I love watching action movies with my dad on weekends!', vi: 'Mình rất thích xem phim hành động cùng bố vào cuối tuần!' },
+      { id: 'sp4', title: '4. Yummy Food (Món ngon yêu thích)', en: 'Fried chicken and ice cream are super delicious!', vi: 'Gà rán và kem ngon tuyệt cú mèo!' },
+      { id: 'sp5', title: '5. Drawing Anime (Vẽ tranh Anime)', en: 'Drawing Anime eyes is fun. Pink and blue are my favorite colors!', vi: 'Vẽ mắt Anime thật vui. Màu hồng và xanh dương là màu yêu thích của mình!' },
+      { id: 'sp6', title: '6. Fun Weather (Thời tiết)', en: 'Today is sunny and cool. Let us go outside and play!', vi: 'Hôm nay trời nắng đẹp và mát mẻ. Ra ngoài chơi thôi nào!' },
+      { id: 'sp7', title: '7. Space & Stars (Vũ trụ & Ngôi sao)', en: 'Look at the bright Moon and shiny stars in the night sky!', vi: 'Nhìn Mặt Trăng sáng và những ngôi sao lấp lánh trên bầu trời đêm kìa!' },
+      { id: 'sp8', title: '8. Handmade Crafts (Làm đồ thủ công)', en: 'I can make a cute paper star and a colorful bookmark!', vi: 'Mình có thể làm một ngôi sao giấy xinh xắn và chiếc kẹp sách nhiều màu!' },
+      { id: 'sp9', title: '9. Smart Study (Học vui mỗi ngày)', en: 'English is fun when I play games and learn new words!', vi: 'Tiếng Anh thật vui khi mình vừa chơi trò chơi vừa học từ mới!' },
+      { id: 'sp10', title: '10. Stay Safe Online (An toàn mạng)', en: 'I never tell strangers my password or home address!', vi: 'Mình không bao giờ nói mật khẩu hay địa chỉ nhà cho người lạ!' },
+      { id: 'sp11', title: '11. Four Seasons (Bốn mùa)', en: 'I love autumn because the wind is cool and gentle!', vi: 'Mình thích mùa thu vì làn gió thật mát mẻ và dịu dàng!' },
+      { id: 'sp12', title: '12. Super Hero (Siêu anh hùng)', en: 'A good hero is brave, kind, and always helps friends!', vi: 'Một người hùng tốt bụng thì dũng cảm, nhân hậu và luôn giúp đỡ bạn bè!' },
     ];
 
     const VIET_UPGRADES = [
@@ -929,50 +958,50 @@
     const VOCAB_CHIPS = ['lấp lánh', 'rì rào', 'dịu dàng', 'thoang thoảng', 'uy nghi', 'tinh nghịch', 'óng ả', 'trong trẻo', 'rộn ràng', 'mềm mại', 'lung linh', 'ấm áp'];
 
     const FLASHCARDS = [
-      { cat: 'School & Study', en: 'Curiosity', ipa: '/ˌkjʊə.riˈɒs.ə.ti/', vi: 'Sự tò mò, ham học hỏi', ex: 'Curiosity helps scientists discover amazing things.' },
-      { cat: 'School & Study', en: 'Brilliant', ipa: '/ˈbrɪl.jənt/', vi: 'Thông minh xuất sắc', ex: 'That is a brilliant answer!' },
-      { cat: 'School & Study', en: 'Concentrate', ipa: '/ˈkɒn.sən.treɪt/', vi: 'Tập trung cao độ', ex: 'I concentrate on my math homework for 25 minutes.' },
-      { cat: 'School & Study', en: 'Achievement', ipa: '/əˈtʃiːv.mənt/', vi: 'Thành tích, thành tựu', ex: 'Winning this gold trophy is a great achievement.' },
-      { cat: 'School & Study', en: 'Confident', ipa: '/ˈkɒn.fɪ.dənt/', vi: 'Tự tin', ex: 'She feels confident when speaking English.' },
-      { cat: 'School & Study', en: 'Experiment', ipa: '/ɪkˈsper.ɪ.mənt/', vi: 'Thí nghiệm khoa học', ex: 'We did a fun science experiment in class.' },
-      { cat: 'Nature & Weather', en: 'Atmosphere', ipa: '/ˈæt.mə.sfɪər/', vi: 'Bầu khí quyển', ex: 'Earth’s atmosphere protects us from space rocks.' },
-      { cat: 'Nature & Weather', en: 'Breeze', ipa: '/briːz/', vi: 'Làn gió nhẹ mát rượi', ex: 'A cool autumn breeze is blowing.' },
-      { cat: 'Nature & Weather', en: 'Forecast', ipa: '/ˈfɔː.kɑːst/', vi: 'Dự báo (thời tiết)', ex: 'Dad checks the weather forecast every morning.' },
-      { cat: 'Nature & Weather', en: 'Lightning', ipa: '/ˈlaɪt.nɪŋ/', vi: 'Tia chớp, sét', ex: 'Lightning flashes brightly in the dark sky.' },
-      { cat: 'Nature & Weather', en: 'Gravity', ipa: '/ˈɡræv.ə.ti/', vi: 'Trọng lực (lực hút)', ex: 'Gravity keeps our feet on the ground.' },
-      { cat: 'Nature & Weather', en: 'Ecosystem', ipa: '/ˈiː.kəʊ.sɪs.təm/', vi: 'Hệ sinh thái', ex: 'Every tree and animal is part of the forest ecosystem.' },
-      { cat: 'Hobbies & Movies', en: 'Creative', ipa: '/kriˈeɪ.tɪv/', vi: 'Sáng tạo', ex: 'Making handmade gifts is a very creative hobby.' },
-      { cat: 'Hobbies & Movies', en: 'Character', ipa: '/ˈkær.ək.tər/', vi: 'Nhân vật (phim/truyện)', ex: 'Who is your favorite anime character?' },
-      { cat: 'Hobbies & Movies', en: 'Adventure', ipa: '/ədˈven.tʃər/', vi: 'Cuộc phiêu lưu', ex: 'This action movie is full of exciting adventure.' },
-      { cat: 'Hobbies & Movies', en: 'Sketch', ipa: '/sketʃ/', vi: 'Phác họa, vẽ phác', ex: 'I like to sketch cute cats in my notebook.' },
-      { cat: 'Hobbies & Movies', en: 'Courageous', ipa: '/kəˈreɪ.dʒəs/', vi: 'Dũng cảm, gan dạ', ex: 'The courageous hero saved the whole city.' },
-      { cat: 'Hobbies & Movies', en: 'Masterpiece', ipa: '/ˈmɑː.stə.piːs/', vi: 'Kiệt tác', ex: 'Your colorful drawing is a true masterpiece!' },
-      { cat: 'Tech & AI', en: 'Algorithm', ipa: '/ˈæl.ɡə.rɪ.ðəm/', vi: 'Thuật toán', ex: 'Computers follow an algorithm to solve puzzles.' },
-      { cat: 'Tech & AI', en: 'Password', ipa: '/ˈpɑːs.wɜːd/', vi: 'Mật khẩu bảo mật', ex: 'Never share your secret password with strangers.' },
-      { cat: 'Tech & AI', en: 'Satellite', ipa: '/ˈsæt.əl.aɪt/', vi: 'Vệ tinh vũ trụ', ex: 'Weather satellites take pictures of clouds from space.' },
-      { cat: 'Tech & AI', en: 'Digital', ipa: '/ˈdɪdʒ.ɪ.təl/', vi: 'Kỹ thuật số', ex: 'We are learning smart digital skills.' },
-      { cat: 'Tech & AI', en: 'Verify', ipa: '/ˈver.ɪ.faɪ/', vi: 'Kiểm chứng, xác minh', ex: 'Always verify facts you read on the internet.' },
-      { cat: 'Tech & AI', en: 'Innovation', ipa: '/ˌɪn.əˈveɪ.ʃən/', vi: 'Sự đổi mới, sáng kiến', ex: 'AI is a big innovation in modern science.' },
+      { cat: 'Đời sống & Vui chơi', en: 'Hero', ipa: '/ˈhɪə.rəʊ/', vi: 'Anh hùng', ex: 'The brave hero saved the cat.' },
+      { cat: 'Đời sống & Vui chơi', en: 'Rainbow', ipa: '/ˈreɪn.bəʊ/', vi: 'Cầu vồng', ex: 'Look at the colorful rainbow!' },
+      { cat: 'Đời sống & Vui chơi', en: 'Delicious', ipa: '/dɪˈlɪʃ.əs/', vi: 'Ngon tuyệt', ex: 'This fried chicken is delicious.' },
+      { cat: 'Đời sống & Vui chơi', en: 'Surprise', ipa: '/səˈpraɪz/', vi: 'Điều bất ngờ', ex: 'I made a surprise gift for Dad.' },
+      { cat: 'Đời sống & Vui chơi', en: 'Friendly', ipa: '/ˈfrend.li/', vi: 'Thân thiện', ex: 'Dolphins are very friendly animals.' },
+      { cat: 'Đời sống & Vui chơi', en: 'Journey', ipa: '/ˈdʒɜː.ni/', vi: 'Chuyến phiêu lưu', ex: 'Reading books is a fun journey.' },
+      { cat: 'Thiên nhiên & Vũ trụ', en: 'Planet', ipa: '/ˈplæn.ɪt/', vi: 'Hành tinh', ex: 'Earth is our beautiful planet.' },
+      { cat: 'Thiên nhiên & Vũ trụ', en: 'Ocean', ipa: '/ˈəʊ.ʃən/', vi: 'Đại dương', ex: 'Octopuses live deep in the ocean.' },
+      { cat: 'Thiên nhiên & Vũ trụ', en: 'Breeze', ipa: '/briːz/', vi: 'Làn gió mát', ex: 'I love the cool autumn breeze.' },
+      { cat: 'Thiên nhiên & Vũ trụ', en: 'Lightning', ipa: '/ˈlaɪt.nɪŋ/', vi: 'Tia chớp', ex: 'Lightning is faster than thunder.' },
+      { cat: 'Thiên nhiên & Vũ trụ', en: 'Forest', ipa: '/ˈfɒr.ɪst/', vi: 'Khu rừng', ex: 'Many animals live in the forest.' },
+      { cat: 'Thiên nhiên & Vũ trụ', en: 'Rocket', ipa: '/ˈrɒk.ɪt/', vi: 'Tên lửa', ex: 'Astronauts fly to space in a rocket.' },
+      { cat: 'Vẽ & Anime', en: 'Sketch', ipa: '/sketʃ/', vi: 'Vẽ phác thảo', ex: 'I like to sketch cute cats.' },
+      { cat: 'Vẽ & Anime', en: 'Creative', ipa: '/kriˈeɪ.tɪv/', vi: 'Sáng tạo', ex: 'You have very creative ideas!' },
+      { cat: 'Vẽ & Anime', en: 'Colorful', ipa: '/ˈkʌl.ə.fəl/', vi: 'Đầy màu sắc', ex: 'My bookmark is bright and colorful.' },
+      { cat: 'Vẽ & Anime', en: 'Sparkle', ipa: '/ˈspɑː.kəl/', vi: 'Lấp lánh', ex: 'Anime eyes sparkle like stars.' },
+      { cat: 'Vẽ & Anime', en: 'Cartoon', ipa: '/kɑːˈtuːn/', vi: 'Phim hoạt hình', ex: 'We watched a funny cartoon.' },
+      { cat: 'Vẽ & Anime', en: 'Origami', ipa: '/ˌɒr.ɪˈɡɑː.mi/', vi: 'Nghệ thuật gấp giấy', ex: 'I folded a paper star with origami.' },
+      { cat: 'Công nghệ & An toàn', en: 'Password', ipa: '/ˈpɑːs.wɜːd/', vi: 'Mật khẩu', ex: 'Keep your password secret!' },
+      { cat: 'Công nghệ & An toàn', en: 'Robot', ipa: '/ˈrəʊ.bɒt/', vi: 'Người máy', ex: 'This mini robot helps us study.' },
+      { cat: 'Công nghệ & An toàn', en: 'Secret', ipa: '/ˈsiː.krət/', vi: 'Bí mật', ex: 'Lemon juice makes secret ink.' },
+      { cat: 'Công nghệ & An toàn', en: 'Curious', ipa: '/ˈkjʊə.ri.əs/', vi: 'Tò mò, ham khám phá', ex: 'Curious kids learn new things fast.' },
+      { cat: 'Công nghệ & An toàn', en: 'Smart', ipa: '/smɑːt/', vi: 'Thông minh', ex: 'That is a very smart answer!' },
+      { cat: 'Công nghệ & An toàn', en: 'Safe', ipa: '/seɪf/', vi: 'An toàn', ex: 'Always stay safe on the internet.' },
     ];
 
-    // 60 Questions across 4 subject banks
+    // 70 Fun Quiz Questions across 4 subject banks (Light English + Rich Fun Facts & Logic)
     const QUIZ_BANK = [
-      // English Edupia 4 (15)
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"She ___ to school by bike every morning."', opts: ['go', 'goes', 'going', 'went'], ans: 1, exp: 'Chủ ngữ "She" ở thì hiện tại đơn dùng "goes".' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Look! The birds ___ in the sky."', opts: ['fly', 'flew', 'are flying', 'is flying'], ans: 2, exp: '"Look!" + chủ ngữ số nhiều "birds" -> "are flying".' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: 'What is the opposite of "ancient"?', opts: ['old', 'modern', 'heavy', 'quiet'], ans: 1, exp: 'Ancient (cổ xưa) >< Modern (hiện đại).' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"I am very interested ___ drawing anime."', opts: ['on', 'at', 'in', 'with'], ans: 2, exp: 'Cấu trúc: be interested in + V-ing/Noun.' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Yesterday, we ___ a great action movie."', opts: ['watch', 'watched', 'watching', 'watches'], ans: 1, exp: 'Yesterday -> thì quá khứ đơn: "watched".' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"This math puzzle is ___ than the last one."', opts: ['easy', 'easier', 'easiest', 'more easy'], ans: 1, exp: 'So sánh hơn: easy -> easier.' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: 'Choose the odd one out (khác loại):', opts: ['Astronaut', 'Scientist', 'Detective', 'Telescope'], ans: 3, exp: 'Telescope là đồ vật (kính thiên văn), 3 từ kia là nghề nghiệp.' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Would you like ___ orange juice?"', opts: ['a', 'an', 'some', 'many'], ans: 2, exp: 'Lời mời lịch sự dùng "some" với danh từ không đếm được.' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: 'What does "curious" mean?', opts: ['Ham học hỏi, tò mò', 'Buồn ngủ', 'Nhút nhát', 'Mệt mỏi'], ans: 0, exp: '"Curious" nghĩa là tò mò, thích khám phá.' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"My dad is ___ than me."', opts: ['tall', 'taller', 'tallest', 'more tall'], ans: 1, exp: 'So sánh hơn tính từ ngắn: taller.' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"How ___ books do you have?"', opts: ['much', 'many', 'old', 'often'], ans: 1, exp: 'Books đếm được số nhiều -> "How many".' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"We ___ go to school on Sundays."', opts: ['doesn’t', 'don’t', 'aren’t', 'isn’t'], ans: 1, exp: 'Chủ ngữ "We" phủ định động từ thường dùng "don’t".' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: 'Synonym (đồng nghĩa) of "clever" is:', opts: ['smart', 'lazy', 'slow', 'sad'], ans: 0, exp: 'Clever = Smart (thông minh).' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Where ___ you born?"', opts: ['was', 'were', 'are', 'did'], ans: 1, exp: 'Chủ ngữ "you" ở quá khứ dùng "were".' },
-      { cat: 'english', catName: 'Tiếng Anh Edupia 4', q: '"Can you play the piano?" — "Yes, ___."', opts: ['I do', 'I am', 'I can', 'I have'], ans: 2, exp: 'Câu hỏi với "Can" trả lời là "Yes, I can."' },
+      // Tiếng Anh Vui Nhộn (15 câu cơ bản, dễ hiểu)
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Con vật nào trong Tiếng Anh là "Octopus"?', opts: ['Con bạch tuộc', 'Con cá heo', 'Con chim cánh cụt', 'Con rái cá'], ans: 0, exp: 'Octopus = Con bạch tuộc (có 3 trái tim đó!).' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Từ "Rainbow" có nghĩa là gì?', opts: ['Đám mây', 'Cầu vồng', 'Ngôi sao', 'Mặt Trăng'], ans: 1, exp: 'Rainbow = Cầu vồng.' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: '"She ___ a cute cat."', opts: ['have', 'has', 'having', 'are'], ans: 1, exp: 'Chủ ngữ "She" đi với "has" (Cô ấy có một chú mèo dễ thương).' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Trái nghĩa với từ "Big" (to lớn) là gì?', opts: ['Tall', 'Small', 'Fast', 'Hot'], ans: 1, exp: 'Big (to) >< Small (nhỏ).' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: '"I ___ drawing Anime."', opts: ['am', 'is', 'are', 'be'], ans: 0, exp: '"I" luôn đi với "am" (I am drawing...).' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Từ "Delicious" dùng để khen điều gì?', opts: ['Món ăn rất ngon', 'Trời rất lạnh', 'Bài toán rất dài', 'Chạy rất nhanh'], ans: 0, exp: 'Delicious = Ngon tuyệt!' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Số "Twenty-four" là số bao nhiêu?', opts: ['14', '24', '42', '20'], ans: 1, exp: 'Twenty (20) + four (4) = 24.' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Từ nào chỉ "Mật khẩu" trong Tiếng Anh?', opts: ['Password', 'Rocket', 'Forest', 'Pencil'], ans: 0, exp: 'Password = Mật khẩu bảo mật.' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: '"How ___ apples do you have?" — "Three apples."', opts: ['much', 'many', 'old', 'color'], ans: 1, exp: 'Hỏi số lượng quả táo đếm được dùng "How many".' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Từ "Penguin" là con vật đáng yêu nào?', opts: ['Chim cánh cụt', 'Gấu trúc', 'Hươu cao cổ', 'Cá mập'], ans: 0, exp: 'Penguin = Chim cánh cụt.' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: '"Look! The dog ___ in the garden."', opts: ['run', 'is running', 'ran', 'runs'], ans: 1, exp: 'Có "Look!" chỉ hành động đang diễn ra -> "is running".' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Từ "Hero" nghĩa là gì?', opts: ['Anh hùng', 'Phù thủy', 'Robot', 'Phi hành gia'], ans: 0, exp: 'Hero = Anh hùng.' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Màu "Purple" là màu gì?', opts: ['Màu hồng', 'Màu tím', 'Màu cam', 'Màu vàng'], ans: 1, exp: 'Purple = Màu tím (màu lưỡi hươu cao cổ!).' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: '"My dad is ___ than me."', opts: ['tall', 'taller', 'tallest', 'short'], ans: 1, exp: 'So sánh hơn: taller (cao hơn).' },
+      { cat: 'english', catName: 'Tiếng Anh Vui Nhộn', q: 'Từ "Astronaut" có nghĩa là gì?', opts: ['Phi hành gia', 'Họa sĩ', 'Bác sĩ', 'Đầu bếp'], ans: 0, exp: 'Astronaut = Phi hành gia bay vào vũ trụ.' },
 
       // Tiếng Việt Tinh Hoa (15)
       { cat: 'viet', catName: 'Tiếng Việt Tinh Hoa', q: 'Từ nào sau đây là từ láy toàn bộ?', opts: ['Xanh xanh', 'Xanh ngắt', 'Xanh tươi', 'Xanh lam'], ans: 0, exp: '"Xanh xanh" lặp lại hoàn toàn tiếng gốc.' },
@@ -991,39 +1020,49 @@
       { cat: 'viet', catName: 'Tiếng Việt Tinh Hoa', q: 'Từ nào viết ĐÚNG chính tả?', opts: ['Lãng mạng', 'Lãng mạn', 'Lảng mạn', 'Lảng mạng'], ans: 1, exp: '"Lãng mạn" (không có chữ g ở cuối).' },
       { cat: 'viet', catName: 'Tiếng Việt Tinh Hoa', q: 'Dấu ngoặc kép thường dùng để làm gì?', opts: ['Kết thúc câu hỏi', 'Dẫn lời nói trực tiếp', 'Ngăn cách trạng ngữ', 'Báo hiệu hết đoạn'], ans: 1, exp: 'Dấu ngoặc kép dùng dẫn lời nói trực tiếp hoặc từ dùng nghĩa đặc biệt.' },
 
-      // Đấu Trường Tư Duy Toán CVA (15)
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Tính nhanh: 25 × 12 × 4 = ?', opts: ['1000', '1200', '1400', '120'], ans: 1, exp: '(25 × 4) × 12 = 100 × 12 = 1200.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Tìm số tiếp theo trong dãy: 1, 1, 2, 3, 5, 8, 13, ...', opts: ['18', '20', '21', '24'], ans: 2, exp: 'Dãy Fibonacci: mỗi số bằng tổng 2 số trước (8 + 13 = 21).' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Tổng hai số là 84, hiệu hai số là 16. Số lớn là:', opts: ['34', '45', '50', '52'], ans: 2, exp: 'Số lớn = (84 + 16) : 2 = 50.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Hình vuông có chu vi 48 cm. Diện tích hình vuông là:', opts: ['120 cm²', '144 cm²', '169 cm²', '96 cm²'], ans: 1, exp: 'Cạnh = 48 : 4 = 12 cm. Diện tích = 12 × 12 = 144 cm².' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Tính nhanh: 1 + 2 + 3 + ... + 10 = ?', opts: ['45', '50', '55', '60'], ans: 2, exp: 'Ghép cặp (1+10) × 5 = 55.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Trung bình cộng của 4 số là 25. Tổng của 4 số đó là:', opts: ['50', '75', '100', '125'], ans: 2, exp: 'Tổng = Trung bình cộng × số số hạng = 25 × 4 = 100.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Tính nhanh: 99 × 8 + 8 = ?', opts: ['792', '800', '808', '880'], ans: 1, exp: '(99 + 1) × 8 = 100 × 8 = 800.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Hình chữ nhật có chiều dài gấp đôi chiều rộng, chu vi 36 cm. Chiều rộng là:', opts: ['6 cm', '8 cm', '9 cm', '12 cm'], ans: 0, exp: 'Nửa chu vi = 18 cm. Tổng số phần = 3 -> Rộng = 18 : 3 = 6 cm.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Có bao nhiêu số tự nhiên có 2 chữ số?', opts: ['89', '90', '91', '99'], ans: 1, exp: 'Từ 10 đến 99 có: (99 - 10) + 1 = 90 số.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Tìm x: x × 5 + 15 = 65', opts: ['x = 8', 'x = 10', 'x = 12', 'x = 15'], ans: 1, exp: 'x × 5 = 50 -> x = 10.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Phân số nào lớn nhất trong các phân số sau?', opts: ['3/5', '7/10', '1/2', '3/4'], ans: 3, exp: 'Quy đồng mẫu 20: 12/20, 14/20, 10/20, 15/20 -> 3/4 lớn nhất.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: '4 giờ 15 phút bằng bao nhiêu phút?', opts: ['245 phút', '255 phút', '265 phút', '235 phút'], ans: 1, exp: '4 × 60 + 15 = 255 phút.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Tuổi mẹ và con cộng lại là 42 tuổi. Mẹ hơn con 26 tuổi. Tuổi con là:', opts: ['7 tuổi', '8 tuổi', '9 tuổi', '10 tuổi'], ans: 1, exp: 'Tuổi con = (42 - 26) : 2 = 8 tuổi.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Tính nhanh: 125 × 8 × 3 = ?', opts: ['300', '3000', '2400', '1500'], ans: 1, exp: '125 × 8 = 1000; 1000 × 3 = 3000.' },
-      { cat: 'math', catName: 'Đấu Trường Tư Duy CVA', q: 'Số chia hết cho cả 2, 3 và 5 là:', opts: ['45', '50', '60', '75'], ans: 2, exp: 'Chia hết cho 2 và 5 tận cùng 0; 6+0=6 chia hết cho 3 -> 60.' },
+      // Toán Nhanh & Logic (15)
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Tính nhanh: 25 × 12 × 4 = ?', opts: ['1000', '1200', '1400', '120'], ans: 1, exp: '(25 × 4) × 12 = 100 × 12 = 1200.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Tìm số tiếp theo trong dãy: 1, 1, 2, 3, 5, 8, 13, ...', opts: ['18', '20', '21', '24'], ans: 2, exp: 'Dãy Fibonacci: mỗi số bằng tổng 2 số trước (8 + 13 = 21).' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Tổng hai số là 84, hiệu hai số là 16. Số lớn là:', opts: ['34', '45', '50', '52'], ans: 2, exp: 'Số lớn = (84 + 16) : 2 = 50.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Hình vuông có chu vi 48 cm. Diện tích hình vuông là:', opts: ['120 cm²', '144 cm²', '169 cm²', '96 cm²'], ans: 1, exp: 'Cạnh = 48 : 4 = 12 cm. Diện tích = 12 × 12 = 144 cm².' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Tính nhanh: 1 + 2 + 3 + ... + 10 = ?', opts: ['45', '50', '55', '60'], ans: 2, exp: 'Ghép cặp (1+10) × 5 = 55.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Trung bình cộng của 4 số là 25. Tổng của 4 số đó là:', opts: ['50', '75', '100', '125'], ans: 2, exp: 'Tổng = Trung bình cộng × số số hạng = 25 × 4 = 100.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Tính nhanh: 99 × 8 + 8 = ?', opts: ['792', '800', '808', '880'], ans: 1, exp: '(99 + 1) × 8 = 100 × 8 = 800.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Hình chữ nhật có chiều dài gấp đôi chiều rộng, chu vi 36 cm. Chiều rộng là:', opts: ['6 cm', '8 cm', '9 cm', '12 cm'], ans: 0, exp: 'Nửa chu vi = 18 cm. Tổng số phần = 3 -> Rộng = 18 : 3 = 6 cm.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Có bao nhiêu số tự nhiên có 2 chữ số?', opts: ['89', '90', '91', '99'], ans: 1, exp: 'Từ 10 đến 99 có: (99 - 10) + 1 = 90 số.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Tìm x: x × 5 + 15 = 65', opts: ['x = 8', 'x = 10', 'x = 12', 'x = 15'], ans: 1, exp: 'x × 5 = 50 -> x = 10.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Phân số nào lớn nhất trong các phân số sau?', opts: ['3/5', '7/10', '1/2', '3/4'], ans: 3, exp: 'Quy đồng mẫu 20: 12/20, 14/20, 10/20, 15/20 -> 3/4 lớn nhất.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: '4 giờ 15 phút bằng bao nhiêu phút?', opts: ['245 phút', '255 phút', '265 phút', '235 phút'], ans: 1, exp: '4 × 60 + 15 = 255 phút.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Tuổi mẹ và con cộng lại là 42 tuổi. Mẹ hơn con 26 tuổi. Tuổi con là:', opts: ['7 tuổi', '8 tuổi', '9 tuổi', '10 tuổi'], ans: 1, exp: 'Tuổi con = (42 - 26) : 2 = 8 tuổi.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Tính nhanh: 125 × 8 × 3 = ?', opts: ['300', '3000', '2400', '1500'], ans: 1, exp: '125 × 8 = 1000; 1000 × 3 = 3000.' },
+      { cat: 'math', catName: 'Toán Nhanh & Logic', q: 'Số chia hết cho cả 2, 3 và 5 là:', opts: ['45', '50', '60', '75'], ans: 2, exp: 'Chia hết cho 2 và 5 tận cùng 0; 6+0=6 chia hết cho 3 -> 60.' },
 
-      // Khoa học & Đời sống (15)
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Hiện tượng nước biển Thái Bình Dương nóng lên gây mùa đông ấm là:', opts: ['El Niño', 'La Niña', 'Nhật thực', 'Thủy triều'], ans: 0, exp: 'El Niño làm gió mùa đông yếu đi.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Khí nào chiếm tỷ lệ cao nhất (~78%) trong không khí?', opts: ['Oxy', 'Nitơ', 'Cacbonic', 'Hydro'], ans: 1, exp: 'Nitơ chiếm ~78%, Oxy chiếm ~21%.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Bạch tuộc có bao nhiêu trái tim?', opts: ['1', '2', '3', '4'], ans: 2, exp: 'Bạch tuộc có 3 trái tim và máu màu xanh.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Hành tinh nào có vành đai băng đá nổi tiếng nhất?', opts: ['Sao Hỏa', 'Sao Kim', 'Sao Thổ', 'Sao Thủy'], ans: 2, exp: 'Sao Thổ nổi tiếng với hệ thống vành đai rực rỡ.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Chữ "AI" là viết tắt của cụm từ nào?', opts: ['Auto Internet', 'Artificial Intelligence', 'Active Info', 'Apple Icon'], ans: 1, exp: 'Artificial Intelligence = Trí tuệ nhân tạo.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Phím tắt giúp hoàn tác (quay lại bước trước) trên laptop là:', opts: ['Ctrl + C', 'Ctrl + V', 'Ctrl + Z', 'Ctrl + P'], ans: 2, exp: 'Ctrl + Z là Undo (hoàn tác).' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Ánh sáng Mặt Trời mất khoảng bao lâu để tới Trái Đất?', opts: ['8 giây', '8 phút', '8 giờ', '8 ngày'], ans: 1, exp: 'Khoảng 8 phút 20 giây.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Số điện thoại Tổng đài Quốc gia Bảo vệ Trẻ em Việt Nam là:', opts: ['111', '113', '114', '115'], ans: 0, exp: '111 là Tổng đài Quốc gia Bảo vệ Trẻ em miễn phí 24/7.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Đầu bút bi có bộ phận nào giúp mực ra đều không lem?', opts: ['Lò xo', 'Viên bi kim loại siêu nhỏ', 'Miếng xốp', 'Sợi chỉ'], ans: 1, exp: 'Viên bi kim loại lăn tròn kéo mực xuống giấy.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Nước tinh khiết sôi ở nhiệt độ bao nhiêu độ C?', opts: ['80°C', '90°C', '100°C', '120°C'], ans: 2, exp: 'Nước sôi ở 100°C ở áp suất tiêu chuẩn.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Kính vỡ an toàn trong phim hành động thường làm từ gì?', opts: ['Đường nóng chảy', 'Đá lạnh', 'Nhựa cứng', 'Giấy bạc'], ans: 0, exp: '"Kính đường" (Sugar glass) vỡ ra không làm đứt tay diễn viên.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Để nhân vật Anime chuyển động mượt, cần khoảng bao nhiêu hình cho 1 giây?', opts: ['2 hình', '5 hình', '24 hình', '100 hình'], ans: 2, exp: 'Hoạt hình chuẩn cần tới 24 khung hình/giây.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Vì sao cửa sổ máy bay luôn có góc bo tròn?', opts: ['Cho đẹp', 'Phân tán áp suất đều', 'Tiết kiệm kính', 'Dễ lau chùi'], ans: 1, exp: 'Góc tròn tránh tập trung áp suất không khí khi bay cao.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Thực phẩm nào hầu như không bao giờ bị hỏng nếu bảo quản kín?', opts: ['Sữa tươi', 'Mật ong nguyên chất', 'Bánh mì', 'Rau xanh'], ans: 1, exp: 'Mật ong rất ít nước nên vi khuẩn không thể phát triển.' },
-      { cat: 'science', catName: 'Khoa Học & Đời Sống', q: 'Bộ phận nào của cơ thể điều khiển mọi suy nghĩ và cảm xúc?', opts: ['Phổi', 'Dạ dày', 'Bộ não', 'Xương'], ans: 2, exp: 'Bộ não có khoảng 86 tỷ tế bào thần kinh điều khiển cơ thể.' },
+      // Bí Mật Kỳ Thú (25 câu từ 70 Fact!)
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Hiện tượng nước biển Thái Bình Dương nóng lên gây mùa đông ấm là:', opts: ['El Niño', 'La Niña', 'Nhật thực', 'Thủy triều'], ans: 0, exp: 'El Niño làm gió mùa đông yếu đi.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Khí nào chiếm tỷ lệ cao nhất (~78%) trong không khí?', opts: ['Oxy', 'Nitơ', 'Cacbonic', 'Hydro'], ans: 1, exp: 'Nitơ chiếm ~78%, Oxy chiếm ~21%.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Bạch tuộc có bao nhiêu trái tim?', opts: ['1', '2', '3', '4'], ans: 2, exp: 'Bạch tuộc có 3 trái tim và máu màu xanh.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Hành tinh nào nhẹ đến mức có thể nổi trên mặt nước?', opts: ['Sao Hỏa', 'Sao Kim', 'Sao Thổ', 'Sao Thủy'], ans: 2, exp: 'Sao Thổ cấu tạo chủ yếu từ khí nhẹ nên có thể nổi trên nước!' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Chữ "AI" là viết tắt của cụm từ nào?', opts: ['Auto Internet', 'Artificial Intelligence', 'Active Info', 'Apple Icon'], ans: 1, exp: 'Artificial Intelligence = Trí tuệ nhân tạo.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Phím tắt giúp hoàn tác (quay lại bước trước) trên máy tính là:', opts: ['Ctrl + C', 'Ctrl + V', 'Ctrl + Z', 'Ctrl + P'], ans: 2, exp: 'Ctrl + Z là Undo (hoàn tác).' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Ánh sáng Mặt Trời mất khoảng bao lâu để tới Trái Đất?', opts: ['8 giây', '8 phút', '8 giờ', '8 ngày'], ans: 1, exp: 'Khoảng 8 phút 20 giây.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Số điện thoại Tổng đài Quốc gia Bảo vệ Trẻ em Việt Nam là:', opts: ['111', '113', '114', '115'], ans: 0, exp: '111 là Tổng đài Quốc gia Bảo vệ Trẻ em miễn phí 24/7.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Đầu bút bi có bộ phận nào giúp mực ra đều không lem?', opts: ['Lò xo', 'Viên bi kim loại siêu nhỏ', 'Miếng xốp', 'Sợi chỉ'], ans: 1, exp: 'Viên bi kim loại lăn tròn kéo mực xuống giấy.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Nước tinh khiết sôi ở nhiệt độ bao nhiêu độ C?', opts: ['80°C', '90°C', '100°C', '120°C'], ans: 2, exp: 'Nước sôi ở 100°C ở áp suất tiêu chuẩn.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Kính vỡ an toàn trong phim hành động thường làm từ gì?', opts: ['Đường nóng chảy', 'Đá lạnh', 'Nhựa cứng', 'Giấy bạc'], ans: 0, exp: '"Kính đường" (Sugar glass) vỡ ra không làm đứt tay diễn viên.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Để nhân vật Anime chuyển động mượt, cần khoảng bao nhiêu hình cho 1 giây?', opts: ['2 hình', '5 hình', '24 hình', '100 hình'], ans: 2, exp: 'Hoạt hình chuẩn cần tới 24 khung hình/giây.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Vì sao cửa sổ máy bay luôn có góc bo tròn?', opts: ['Cho đẹp', 'Phân tán áp suất đều', 'Tiết kiệm kính', 'Dễ lau chùi'], ans: 1, exp: 'Góc tròn tránh tập trung áp suất không khí khi bay cao.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Thực phẩm nào hầu như không bao giờ bị hỏng nếu bảo quản kín?', opts: ['Sữa tươi', 'Mật ong nguyên chất', 'Bánh mì', 'Rau xanh'], ans: 1, exp: 'Mật ong rất ít nước nên vi khuẩn không thể phát triển.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Loài vật nào nắm tay nhau khi ngủ trên mặt biển để không bị trôi?', opts: ['Rái cá biển', 'Cá mập', 'Chim cánh cụt', 'Bạch tuộc'], ans: 0, exp: 'Rái cá biển nắm tay nhau khi ngủ để sóng biển không đẩy trôi xa!' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Loài bướm nếm vị ngọt của hoa bằng bộ phận nào?', opts: ['Đôi chân', 'Đôi cánh', 'Cái đuôi', 'Đôi mắt'], ans: 0, exp: 'Bộ phận nếm vị của bướm nằm ngay dưới bàn chân!' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Loài vật nào KHÔNG thể cảm nhận được vị ngọt?', opts: ['Loài mèo', 'Loài gấu', 'Loài ong', 'Loài bướm'], ans: 0, exp: 'Lưỡi loài mèo không có thụ thể vị ngọt.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Cầu vồng thực sự có hình gì khi nhìn từ trên máy bay?', opts: ['Hình vòng tròn kín', 'Hình tam giác', 'Hình vuông', 'Hình ngôi sao'], ans: 0, exp: 'Từ máy bay, cầu vồng là một vòng tròn hoàn chỉnh!' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Hành tinh nào có một ngày dài hơn cả một năm của chính nó?', opts: ['Sao Kim', 'Sao Hỏa', 'Sao Mộc', 'Trái Đất'], ans: 0, exp: 'Sao Kim tự quay cực chậm nên 1 ngày dài hơn 1 năm.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Mặt Trời khổng lồ có thể chứa vừa khoảng bao nhiêu Trái Đất bên trong?', opts: ['100 Trái Đất', '1.000 Trái Đất', 'Hơn 1 triệu Trái Đất', '10 Trái Đất'], ans: 2, exp: 'Mặt Trời khổng lồ chứa vừa hơn 1 triệu Trái Đất!' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Con chuột máy tính đầu tiên năm 1964 được làm từ chất liệu gì?', opts: ['Gỗ', 'Nhựa trong suốt', 'Thủy tinh', 'Cao su'], ans: 0, exp: 'Chuột máy tính đầu tiên là một hộp gỗ nhỏ có 2 bánh xe.' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Vì sao hạt ngô nổ bung thành bỏng ngô trắng xốp khi rang nóng?', opts: ['Giọt nước bên trong sôi hóa hơi', 'Do đường chảy ra', 'Do không khí bên ngoài', 'Do vỏ ngô tự nứt'], ans: 0, exp: 'Giọt nước siêu nhỏ trong hạt ngô sôi hóa hơi làm hạt nổ tung!' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Nước chanh có thể dùng để làm trò ảo thuật bí mật nào?', opts: ['Mực viết tàng hình', 'Làm đóng băng nước ngay lập tức', 'Đổi màu sắt thành vàng', 'Tạo sấm sét'], ans: 0, exp: 'Viết bằng nước chanh sẽ tàng hình khi khô và hiện lên khi hơ ấm!' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Lưỡi của hươu cao cổ có màu gì để chống cháy nắng?', opts: ['Màu tím sẫm', 'Màu trắng', 'Màu vàng', 'Màu xanh lá'], ans: 0, exp: 'Lưỡi hươu cao cổ dài tới 50 cm và có màu tím sẫm!' },
+      { cat: 'science', catName: 'Bí Mật Kỳ Thú', q: 'Khi nhân vật anh hùng nhảy xuyên qua kính trong phim, tấm kính đó làm bằng gì?', opts: ['Đường nóng chảy', 'Nước đá', 'Giấy bóng kính', 'Nhựa dẻo'], ans: 0, exp: '"Kính đường" vỡ ra rất thật nhưng hoàn toàn an toàn.' },
     ];
 
     const CYBER_RULES = [
@@ -1101,18 +1140,17 @@
     ];
 
     const DEFAULT_DAILY_MISSIONS = [
-      { id: 'm1', text: 'Học bài Uniclass đầy đủ', xp: 30, coins: 20, done: false },
-      { id: 'm2', text: 'Luyện Tiếng Anh Edupia', xp: 25, coins: 15, done: false },
-      { id: 'm3', text: 'Khám phá Bình dân học vụ số AI', xp: 30, coins: 20, done: false },
-      { id: 'm4', text: 'Đọc sách & viết 3 câu văn hay', xp: 25, coins: 15, done: false },
-      { id: 'm5', text: 'Luyện nói 2 câu dài Tiếng Anh', xp: 25, coins: 15, done: false },
+      { id: 'm1', text: 'Hoàn thành bài trên Uniclass', xp: 30, coins: 20, done: false },
+      { id: 'm2', text: 'Khám phá Bình dân học vụ số AI', xp: 30, coins: 20, done: false },
+      { id: 'm3', text: 'Đọc & ghi nhớ 3 Bí mật kỳ thú mới', xp: 25, coins: 20, done: false },
+      { id: 'm4', text: 'Đọc 1 câu Tiếng Anh ngắn hoặc vẽ 1 hình vui', xp: 25, coins: 15, done: false },
     ];
 
     const DEFAULT_WEEKLY_MISSIONS = [
-      { id: 'w1', text: 'Chuỗi 5 ngày học liên tiếp (Streak 5)', done: false },
-      { id: 'w2', text: 'Đạt hạng S Đấu Trường Tư Duy (Mục tiêu Chu Văn An)', done: false },
-      { id: 'w3', text: 'Luyện nói chuẩn ≥80% trong 5 câu dài Tiếng Anh', done: false },
-      { id: 'w4', text: 'Viết & lưu 3 đoạn văn hay vào Sổ Tay Văn Hay', done: false },
+      { id: 'w1', text: 'Chuỗi 5 ngày khám phá liên tiếp (Streak 5)', done: false },
+      { id: 'w2', text: 'Thuộc 20 Bí mật kỳ thú trong Kho Tri Thức', done: false },
+      { id: 'w3', text: 'Đạt hạng S trong Đấu Trường Đố Vui', done: false },
+      { id: 'w4', text: 'Vẽ xong 2 tranh Anime hoặc làm 1 món Handmade', done: false },
     ];
 
     const TROPHIES = [
@@ -1133,7 +1171,7 @@
       { id: 't15', icon: '🔫', name: 'Xạ Thủ Tập Sự', cond: 'Đấu 1 trận Xạ Thủ', check: s => s.gamesPlayed >= 1 },
       { id: 't16', icon: '🎯', name: 'Bách Phát Bách Trúng', cond: 'Đạt hạng S (≥90%)', check: s => s.bestAccuracy >= 90 },
       { id: 't17', icon: '⚡', name: 'Vua Combo x5', cond: 'Đạt Combo x5', check: s => s.bestCombo >= 5 },
-      { id: 't18', icon: '🧮', name: 'Thần Đồng Toán CVA', cond: 'Hạng S Đấu Trường Tư Duy', check: s => s.mathS },
+      { id: 't18', icon: '🧮', name: 'Thần Đồng Toán CVA', cond: 'Hạng S Toán Nhanh &amp; Logic', check: s => s.mathS },
       { id: 't19', icon: '🇬🇧', name: 'Quán Quân Edupia', cond: 'Hạng S Tiếng Anh', check: s => s.engS },
       { id: 't20', icon: '⏱️', name: 'Tập Trung Thép', cond: '1 phiên Pomodoro', check: s => s.focusSessions >= 1 },
       { id: 't21', icon: '🛡️', name: 'Hiệp Sĩ Mạng', cond: 'Đúng 4 tình huống Mạng', check: s => s.cyberSolved.length >= 4 },
@@ -1686,7 +1724,7 @@
         }"><span class="truncate">${p.title}</span><span>${done ? '✅' : '🎤'}</span></button>`;
       }).join('');
       const p = SPEAKING_PROMPTS[currentSpeakIdx];
-      document.getElementById('sp-topic-badge').textContent = `Bài nói ${currentSpeakIdx + 1}/15`;
+      document.getElementById('sp-topic-badge').textContent = `Câu nói vui ${currentSpeakIdx + 1}/${SPEAKING_PROMPTS.length}`;
       document.getElementById('sp-title').textContent = p.title;
       document.getElementById('sp-en').textContent = p.en;
       document.getElementById('sp-vi').textContent = p.vi;
@@ -1946,7 +1984,7 @@
       document.getElementById('res-acc').textContent = `${acc}%`;
       document.getElementById('res-xp').textContent = `+${xpGain}`;
       document.getElementById('res-coins').textContent = `+${coinGain}`;
-      document.getElementById('res-subtitle').textContent = grade === 'S' ? 'Đỉnh cao Xạ Thủ! Sẵn sàng chinh phục Chu Văn An!' : 'Rất tốt! Luyện thêm 1 trận để lên hạng S nhé!';
+      document.getElementById('res-subtitle').textContent = grade === 'S' ? 'Đỉnh cao Xạ Thủ! Trí nhớ siêu phàm!' : 'Rất tốt! Luyện thêm 1 trận để lên hạng S nhé!';
       playSound('fanfare'); fireConfetti();
       grantRewards({ xp: xpGain, coins: coinGain });
     }
